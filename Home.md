@@ -2,7 +2,7 @@
 Script is under reconstruction. I plan to merge all my tools.
 
 ## If you want to support project:
-* Paypal - paypal.me/EugeneGataulin
+* Paypal - https://paypal.me/EugeneGataulin
 * Gumroad - https://app.gumroad.com/geneugene
 
 ## Social
