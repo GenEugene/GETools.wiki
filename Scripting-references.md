@@ -11,7 +11,7 @@ Main Maya python commands
 * [cmds.rename()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/rename.html)
 * [cmds.delete()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/delete.html)
 * [cmds.objExists()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/objExists.html)
-* [cmds.evalDeferred()](https://download.autodesk.com/us/maya/2010help/CommandsPython/evalDeferred.html) - запуск команды в ближайший безопасный момент, например закрытие окна или удаление нажатой кнопки.
+* [cmds.evalDeferred()](https://download.autodesk.com/us/maya/2010help/CommandsPython/evalDeferred.html) - Running a command at the next safe moment, such as closing a window or deleting a pressed button.
 
 ### Connections
 * [cmds.listConnections()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/listConnections.html)
@@ -37,9 +37,9 @@ Main Maya python commands
 * [cmds.goal()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/goal.html)
 
 ### Other
-* [cmds.pickWalk()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/pickWalk.html) - выделение вверх/вниз/влево/вправо по иерархии
+* [cmds.pickWalk()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/pickWalk.html) - selection up/down/left/right in hierarchy
 * [cmds.playbackOptions()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/playbackOptions.html)
-* [cmds.currentTime()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/currentTime.html) - текущее положение слайдера
+* [cmds.currentTime()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/currentTime.html) - current slider position
 * [cmds.channelBox()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/channelBox.html)
 
 ## UI
@@ -47,7 +47,7 @@ Main Maya python commands
 * [cmds.window()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/window.html)
 * [cmds.windowPref()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/windowPref.html)
 * [cmds.showWindow()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/showWindow.html)
-* [cmds.confirmDialog()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/confirmDialog.html) - всплывающее окошко с подтверждением
+* [cmds.confirmDialog()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/confirmDialog.html) - pop-up confirmation window
 * [cmds.progressBar()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/progressBar.html) - окно с полосой прогресса в процентах
 * [cmds.deleteUI](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/deleteUI.html) - удаление окна
 * [mel.eval()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/eval.html) - конвертация мел команд
