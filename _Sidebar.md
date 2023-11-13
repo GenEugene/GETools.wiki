@@ -1,1 +1,1 @@
-placeholder
+Side menu placeholder
