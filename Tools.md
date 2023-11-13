@@ -1,7 +1,8 @@
 ### Features
-
 * Select Transform hierarchy
 * Locators creation with different baking animation modes
+  * Instant bake animation to locators
+  * Reconstrain original object to baked locator
 * Multiple Constraints
 * Multiple Copy Skin Weights
 * Multiple Rotate Order visibility edit
@@ -14,3 +15,6 @@
 * Delete key range on selected objects
 * Delete Nonkeyable keys on selected objects
 * Timeline range manipulator
+  * Set minimal inner/outer and maximum inner/outer time range
+  * Fast expand inner range to outer
+  * Fast cut outer range to inner
