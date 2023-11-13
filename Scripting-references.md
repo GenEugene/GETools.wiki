@@ -12,17 +12,15 @@ Main Maya python commands
 
 ***
 
-[cmds.rename()]
+* [cmds.rename()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/rename.html)
+* [cmds.delete()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/delete.html)
+* [cmds.objExists()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/objExists.html)
+* [cmds.evalDeferred()](https://download.autodesk.com/us/maya/2010help/CommandsPython/evalDeferred.html) - запуск команды в ближайший безопасный момент, например закрытие окна или удаление нажатой кнопки.
 
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/rename.html)[cmds.delete()]
-
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/delete.html)[cmds.objExists()]
-
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/objExists.html) - проверка "существует ли объект"
-
-[cmds.evalDeferred()](https://download.autodesk.com/us/maya/2010help/CommandsPython/evalDeferred.html) - запуск команды в ближайший безопасный момент, например закрытие окна или удаление нажатой кнопки.
-
-###Connections[cmds.listConnections()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/listConnections.html)[cmds.connectAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/connectAttr.html)[cmds.disconnectAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/disconnectAttr.html)
+### Connections
+* [cmds.listConnections()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/listConnections.html)
+* [cmds.connectAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/connectAttr.html)
+* [cmds.disconnectAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/disconnectAttr.html)
 
 ###Constraints
 [cmds.parentConstraint()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/parentConstraint.html)
