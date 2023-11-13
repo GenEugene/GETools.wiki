@@ -7,7 +7,7 @@
 
 ***
 
-* [Write your idea](https://github.com/GenEugene/GETools/discussions/categories/ideas)
+* [Write your ideas](https://github.com/GenEugene/GETools/discussions/categories/ideas)
 * [Report a problem](https://github.com/GenEugene/GETools/discussions/categories/report-a-problem)
 
 ***
