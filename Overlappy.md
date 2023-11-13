@@ -3,10 +3,16 @@
 * nParticle based (full particle settings control)
 * Translate bake
 * Rotate bake (don't forget to use offset sliders)
-* Scale bake (not implemented yet)
 * Baking on override layers
 * Hierarchy mode
 * Loop mode
+
+***
+
+### Planned features
+* Scale bake
+* Twist simulation support
+* Collisions
 
 ***
 
