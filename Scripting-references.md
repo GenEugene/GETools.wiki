@@ -1,6 +1,12 @@
 Main commands
 
-###Most useful[cmds.select()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/select.html)[cmds.ls()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/ls.html) - создание списка из выделенного или по ключевым словам[cmds.setAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setAttr.html)[cmds.getAttr()]
+###Most useful
+
+[cmds.select()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/select.html)[cmds.ls()]
+
+https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/ls.html - создание списка из выделенного или по ключевым словам
+
+[cmds.setAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setAttr.html)[cmds.getAttr()]
 
 [cmds.matchTransform()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/getAttr.html)
 
