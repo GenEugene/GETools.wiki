@@ -11,6 +11,7 @@
 
 ### Planned features
 * Scale bake
+* Baking on additive layers
 * Twist simulation support
 * Collisions
 
