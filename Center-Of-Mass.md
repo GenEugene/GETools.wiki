@@ -1,3 +1,8 @@
+### Description
+Super useful tool for Center of mass analyze and manipulations. You can rebake any object relative to center mass and then change animation directly on center of mass, so other objects will be automatically counter animated.
+
+***
+
 ### Features
 * Point Constrain based
 * Extra projections on XYZ planes
