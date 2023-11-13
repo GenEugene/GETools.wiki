@@ -1,14 +1,16 @@
 Main Maya python commands
 
-###Most useful
+### Most useful
 
-[cmds.select()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/select.html)
-[cmds.ls()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/ls.html)
-[cmds.setAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setAttr.html)
-[cmds.getAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/getAttr.html)
-[cmds.matchTransform()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/matchTransform.html)
-[cmds.parent()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/parent.html)
-[cmds.duplicate()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/duplicate.html)
+* [cmds.select()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/select.html)
+* [cmds.ls()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/ls.html)
+* [cmds.setAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setAttr.html)
+* [cmds.getAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/getAttr.html)
+* [cmds.matchTransform()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/matchTransform.html)
+* [cmds.parent()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/parent.html)
+* [cmds.duplicate()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/duplicate.html)
+
+***
 
 [cmds.rename()]
 
