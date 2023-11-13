@@ -1,5 +1,4 @@
 ### Features
-
 * Works fast with all selected objects in order
 * nParticle based (full particle settings control)
 * Translate bake
@@ -8,3 +7,8 @@
 * Baking on override layers
 * Hierarchy mode
 * Loop mode
+
+***
+
+### Useful links
+* https://vimeo.com/196234485
