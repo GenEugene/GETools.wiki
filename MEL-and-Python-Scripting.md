@@ -42,7 +42,8 @@ Main Maya python commands
 * [cmds.currentTime()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/currentTime.html) - current slider position
 * [cmds.channelBox()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/channelBox.html)
 
-## UI
+***
+
 ### Window
 * [cmds.window()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/window.html)
 * [cmds.windowPref()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/windowPref.html)
@@ -68,6 +69,8 @@ Main Maya python commands
 * [cmds.frameLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/frameLayout.html)
 * [cmds.flowLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/flowLayout.html)
 * [cmds.gridLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/gridLayout.html)
+
+***
 
 ### Documentations
 * [Maya 2019 MEL documentation](https://help.autodesk.com/view/MAYAUL/2019/ENU/?guid=__Commands_index_html)
