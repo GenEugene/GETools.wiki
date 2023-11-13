@@ -48,7 +48,7 @@ Main Maya python commands
 * [cmds.windowPref()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/windowPref.html)
 * [cmds.showWindow()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/showWindow.html)
 * [cmds.confirmDialog()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/confirmDialog.html) - pop-up confirmation window
-* [cmds.progressBar()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/progressBar.html) - окно с полосой прогресса в процентах
+* [cmds.progressBar()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/progressBar.html) - window with progress bar in percentage
 * [cmds.deleteUI](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/deleteUI.html) - removing a window
 * [mel.eval()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/eval.html) - mel command conversion
 
