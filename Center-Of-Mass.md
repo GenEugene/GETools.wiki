@@ -1,4 +1,4 @@
-### Features:
+### Features
 
 * Point Constrain based
 * Extra projections on XYZ planes
