@@ -10,6 +10,8 @@
 * Paypal - https://paypal.me/EugeneGataulin
 * Gumroad - https://app.gumroad.com/geneugene
 
+***
+
 ### Social
 * Linkedin - https://www.linkedin.com/in/geneugene
 * GitHub - https://github.com/GenEugene/GETools
