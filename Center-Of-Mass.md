@@ -8,5 +8,5 @@
 
 ***
 
-### Useful links:
+### Useful links
 * https://vimeo.com/160028757
