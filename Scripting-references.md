@@ -1,7 +1,6 @@
 Main Maya python commands
 
 ### Most useful
-
 * [cmds.select()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/select.html)
 * [cmds.ls()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/ls.html)
 * [cmds.setAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setAttr.html)
@@ -9,9 +8,6 @@ Main Maya python commands
 * [cmds.matchTransform()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/matchTransform.html)
 * [cmds.parent()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/parent.html)
 * [cmds.duplicate()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/duplicate.html)
-
-***
-
 * [cmds.rename()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/rename.html)
 * [cmds.delete()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/delete.html)
 * [cmds.objExists()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/objExists.html)
@@ -23,24 +19,17 @@ Main Maya python commands
 * [cmds.disconnectAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/disconnectAttr.html)
 
 ###Constraints
-[cmds.parentConstraint()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/parentConstraint.html)
-[cmds.aimConstraint()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/aimConstraint.html)
+* [cmds.parentConstraint()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/parentConstraint.html)
+* [cmds.aimConstraint()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/aimConstraint.html)
 
 ### Keys
-
-[cmds.animLayer()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/animLayer.html)[cmds.bakeResults()]
-
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/bakeResults.html)[cmds.setKeyframe()]
-
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setKeyframe.html)[cmds.copyKey()]
-
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/copyKey.html)[cmds.pasteKey()]
-
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/pasteKey.html)[cmds.cutKey()]
-
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/cutKey.html)[cmds.setInfinity()]
-
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setInfinity.html)
+* [cmds.animLayer()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/animLayer.html)
+* [cmds.bakeResults()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/bakeResults.html)
+* [cmds.setKeyframe()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setKeyframe.html)
+* [cmds.copyKey()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/copyKey.html)
+* [cmds.pasteKey()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/pasteKey.html)
+* [cmds.cutKey()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/cutKey.html)
+* [cmds.setInfinity()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setInfinity.html)
 
 ###Create objects
 [cmds.spaceLocator()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/spaceLocator.html)[cmds.nParticle()]
