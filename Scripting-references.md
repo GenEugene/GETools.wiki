@@ -51,9 +51,12 @@ UI
 
 ###Controllers[cmds.button()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/button.html)[cmds.floatSliderGrp()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/floatSliderGrp.html)[cmds.checkBox()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/checkBox.html)[cmds.radioCollection()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/radioCollection.html)[cmds.radioButton()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/radioButton.html)[cmds.intField()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/intField.html)[cmds.separator()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/separator.html)[cmds.text()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/text.html)
 
-###Layouts[cmds.columnLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/columnLayout.html)[cmds.rowColumnLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/rowColumnLayout.html)[cmds.frameLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/frameLayout.html)[cmds.flowLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/flowLayout.html)[cmds.gridLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/gridLayout.html)
-
-
+### Layouts
+* [cmds.columnLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/columnLayout.html)
+* [cmds.rowColumnLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/rowColumnLayout.html)
+* [cmds.frameLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/frameLayout.html)
+* [cmds.flowLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/flowLayout.html)
+* [cmds.gridLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/gridLayout.html)
 
 ### Documentations
 * [Maya 2019 MEL documentation](https://help.autodesk.com/view/MAYAUL/2019/ENU/?guid=__Commands_index_html)
