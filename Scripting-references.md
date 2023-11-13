@@ -18,7 +18,7 @@ Main Maya python commands
 * [cmds.connectAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/connectAttr.html)
 * [cmds.disconnectAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/disconnectAttr.html)
 
-###Constraints
+### Constraints
 * [cmds.parentConstraint()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/parentConstraint.html)
 * [cmds.aimConstraint()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/aimConstraint.html)
 
@@ -31,7 +31,7 @@ Main Maya python commands
 * [cmds.cutKey()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/cutKey.html)
 * [cmds.setInfinity()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setInfinity.html)
 
-###Create objects
+### Create objects
 [cmds.spaceLocator()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/spaceLocator.html)[cmds.nParticle()]
 
 (https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/nParticle.html)[cmds.goal()]
@@ -39,15 +39,19 @@ Main Maya python commands
 (https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/goal.html)
 
 
-###Other
+### Other
 
 [cmds.pickWalk()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/pickWalk.html) - выделение вверх/вниз/влево/вправо по иерархии[cmds.playbackOptions()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/playbackOptions.html)[cmds.currentTime()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/currentTime.html) - текущее положение слайдера[cmds.channelBox()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/channelBox.html)
 
-
-
-UI
-
-###Window[cmds.window()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/window.html)[cmds.windowPref()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/windowPref.html)[cmds.showWindow()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/showWindow.html)[cmds.confirmDialog()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/confirmDialog.html) - всплывающее окошко с подтверждением[cmds.progressBar()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/progressBar.html) - окно с полосой прогресса в процентах[cmds.deleteUI](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/deleteUI.html) - удаление окна[mel.eval()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/eval.html) - конвертация мел команд
+## UI
+### Window
+* [cmds.window()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/window.html)
+* [cmds.windowPref()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/windowPref.html)
+* [cmds.showWindow()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/showWindow.html)
+* [cmds.confirmDialog()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/confirmDialog.html) - всплывающее окошко с подтверждением
+* [cmds.progressBar()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/progressBar.html) - окно с полосой прогресса в процентах
+* [cmds.deleteUI](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/deleteUI.html) - удаление окна
+* [mel.eval()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/eval.html) - конвертация мел команд
 
 ### Controllers
 * [cmds.button()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/button.html)
