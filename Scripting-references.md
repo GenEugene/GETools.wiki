@@ -28,9 +28,7 @@ UI
 
 
 
-Documentations
-
-[Maya 2019 MEL documentation](https://help.autodesk.com/view/MAYAUL/2019/ENU/?guid=__Commands_index_html)
-[Maya 2019 Python documentation](https://help.autodesk.com/view/MAYAUL/2019/ENU/?guid=__CommandsPython_index_html)
-
-[Python 3.7.4rc1 documentation](https://docs.python.org/3.7/)
+### Documentations
+* [Maya 2019 MEL documentation](https://help.autodesk.com/view/MAYAUL/2019/ENU/?guid=__Commands_index_html)
+* [Maya 2019 Python documentation](https://help.autodesk.com/view/MAYAUL/2019/ENU/?guid=__CommandsPython_index_html)
+* [Python 3.7.4rc1 documentation](https://docs.python.org/3.7/)
