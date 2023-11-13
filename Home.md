@@ -1,3 +1,7 @@
+### [Tools](https://github.com/GenEugene/GETools/wiki/Tools)
+### [Center Of Mass](https://github.com/GenEugene/GETools/wiki/Center-Of-Mass)
+### [Overlappy](https://github.com/GenEugene/GETools/wiki/Overlappy)
+
 ### Support project:
 * Paypal - https://paypal.me/EugeneGataulin
 * Gumroad - https://app.gumroad.com/geneugene
