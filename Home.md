@@ -1,9 +1,9 @@
 ### Read information about modules
-* [Tools](https://github.com/GenEugene/GETools/wiki/Tools)
-* [Center Of Mass](https://github.com/GenEugene/GETools/wiki/Center-Of-Mass)
-* [Overlappy](https://github.com/GenEugene/GETools/wiki/Overlappy)
-* [Experimental](https://github.com/GenEugene/GETools/wiki/Experimental)
-* [MEL and Python Scripting](https://github.com/GenEugene/GETools/wiki/MEL-and-Python-Scripting)
+* Tools - https://github.com/GenEugene/GETools/wiki/Tools
+* Center Of Mass - https://github.com/GenEugene/GETools/wiki/Center-Of-Mass
+* Overlappy - https://github.com/GenEugene/GETools/wiki/Overlappy
+* Experimental - https://github.com/GenEugene/GETools/wiki/Experimental
+* MEL and Python Scripting - https://github.com/GenEugene/GETools/wiki/MEL-and-Python-Scripting
 
 ***
 
