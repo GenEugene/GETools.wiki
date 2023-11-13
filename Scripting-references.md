@@ -49,7 +49,15 @@ UI
 
 ###Window[cmds.window()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/window.html)[cmds.windowPref()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/windowPref.html)[cmds.showWindow()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/showWindow.html)[cmds.confirmDialog()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/confirmDialog.html) - всплывающее окошко с подтверждением[cmds.progressBar()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/progressBar.html) - окно с полосой прогресса в процентах[cmds.deleteUI](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/deleteUI.html) - удаление окна[mel.eval()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/eval.html) - конвертация мел команд
 
-###Controllers[cmds.button()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/button.html)[cmds.floatSliderGrp()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/floatSliderGrp.html)[cmds.checkBox()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/checkBox.html)[cmds.radioCollection()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/radioCollection.html)[cmds.radioButton()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/radioButton.html)[cmds.intField()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/intField.html)[cmds.separator()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/separator.html)[cmds.text()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/text.html)
+### Controllers
+* [cmds.button()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/button.html)
+* [cmds.floatSliderGrp()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/floatSliderGrp.html)
+* [cmds.checkBox()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/checkBox.html)
+* [cmds.radioCollection()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/radioCollection.html)
+* [cmds.radioButton()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/radioButton.html)
+* [cmds.intField()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/intField.html)
+* [cmds.separator()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/separator.html)
+* [cmds.text()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/text.html)
 
 ### Layouts
 * [cmds.columnLayout()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/columnLayout.html)
