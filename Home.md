@@ -7,6 +7,10 @@
 
 ***
 
+* [Report a problem here](https://github.com/GenEugene/GETools/discussions/categories/report-a-problem)
+
+***
+
 ### Support project
 * Paypal - https://paypal.me/EugeneGataulin
 * Gumroad - https://app.gumroad.com/geneugene
