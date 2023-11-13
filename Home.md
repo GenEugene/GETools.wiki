@@ -1,10 +1,8 @@
-Welcome to the GETools wiki!
-
-## If you want to support project:
+### Support project:
 * Paypal - https://paypal.me/EugeneGataulin
 * Gumroad - https://app.gumroad.com/geneugene
 
-## Social
+### Social
 * Linkedin - https://www.linkedin.com/in/geneugene
 * GitHub - https://github.com/GenEugene/GETools
 * Gumroad - https://app.gumroad.com/geneugene
