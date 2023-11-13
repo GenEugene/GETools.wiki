@@ -32,16 +32,15 @@ Main Maya python commands
 * [cmds.setInfinity()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setInfinity.html)
 
 ### Create objects
-[cmds.spaceLocator()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/spaceLocator.html)[cmds.nParticle()]
-
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/nParticle.html)[cmds.goal()]
-
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/goal.html)
-
+* [cmds.spaceLocator()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/spaceLocator.html)
+* [cmds.nParticle()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/nParticle.html)
+* [cmds.goal()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/goal.html)
 
 ### Other
-
-[cmds.pickWalk()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/pickWalk.html) - выделение вверх/вниз/влево/вправо по иерархии[cmds.playbackOptions()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/playbackOptions.html)[cmds.currentTime()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/currentTime.html) - текущее положение слайдера[cmds.channelBox()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/channelBox.html)
+* [cmds.pickWalk()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/pickWalk.html) - выделение вверх/вниз/влево/вправо по иерархии
+* [cmds.playbackOptions()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/playbackOptions.html)
+* [cmds.currentTime()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/currentTime.html) - текущее положение слайдера
+* [cmds.channelBox()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/channelBox.html)
 
 ## UI
 ### Window
