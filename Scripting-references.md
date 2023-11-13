@@ -10,17 +10,53 @@ https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/ls.ht
 
 [cmds.matchTransform()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/getAttr.html)
 
-(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/matchTransform.html)[cmds.parent()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/parent.html)[cmds.duplicate()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/duplicate.html)[cmds.rename()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/rename.html)[cmds.delete()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/delete.html)[cmds.objExists()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/objExists.html) - проверка "существует ли объект"[cmds.evalDeferred()](https://download.autodesk.com/us/maya/2010help/CommandsPython/evalDeferred.html) - запуск команды в ближайший безопасный момент, например закрытие окна или удаление нажатой кнопки.
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/matchTransform.html)[cmds.parent()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/parent.html)[cmds.duplicate()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/duplicate.html)[cmds.rename()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/rename.html)[cmds.delete()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/delete.html)[cmds.objExists()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/objExists.html) - проверка "существует ли объект"
+
+[cmds.evalDeferred()](https://download.autodesk.com/us/maya/2010help/CommandsPython/evalDeferred.html) - запуск команды в ближайший безопасный момент, например закрытие окна или удаление нажатой кнопки.
 
 ###Connections[cmds.listConnections()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/listConnections.html)[cmds.connectAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/connectAttr.html)[cmds.disconnectAttr()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/disconnectAttr.html)
 
-###Constraints[cmds.parentConstraint()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/parentConstraint.html)[cmds.aimConstraint()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/aimConstraint.html)
+###Constraints
+[cmds.parentConstraint()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/parentConstraint.html)
+[cmds.aimConstraint()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/aimConstraint.html)
 
-###Keys[cmds.animLayer()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/animLayer.html)[cmds.bakeResults()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/bakeResults.html)[cmds.setKeyframe()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setKeyframe.html)[cmds.copyKey()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/copyKey.html)[cmds.pasteKey()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/pasteKey.html)[cmds.cutKey()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/cutKey.html)[cmds.setInfinity()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setInfinity.html)
+### Keys
 
-###Create objects[cmds.spaceLocator()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/spaceLocator.html)[cmds.nParticle()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/nParticle.html)[cmds.goal()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/goal.html)
+[cmds.animLayer()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/animLayer.html)[cmds.bakeResults()]
 
-###Other[cmds.pickWalk()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/pickWalk.html) - выделение вверх/вниз/влево/вправо по иерархии[cmds.playbackOptions()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/playbackOptions.html)[cmds.currentTime()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/currentTime.html) - текущее положение слайдера[cmds.channelBox()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/channelBox.html)
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/bakeResults.html)[cmds.setKeyframe()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setKeyframe.html)[cmds.copyKey()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/copyKey.html)[cmds.pasteKey()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/pasteKey.html)[cmds.cutKey()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/cutKey.html)[cmds.setInfinity()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/setInfinity.html)
+
+###Create objects
+[cmds.spaceLocator()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/spaceLocator.html)[cmds.nParticle()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/nParticle.html)[cmds.goal()]
+
+(https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/goal.html)
+
+
+###Other
+
+[cmds.pickWalk()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/pickWalk.html) - выделение вверх/вниз/влево/вправо по иерархии[cmds.playbackOptions()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/playbackOptions.html)[cmds.currentTime()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/currentTime.html) - текущее положение слайдера[cmds.channelBox()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/channelBox.html)
 
 
 
