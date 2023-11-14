@@ -1,3 +1,5 @@
+## [List of tasks](https://github.com/GenEugene/GETools/milestone/3)
+
 ### Features
 * Select Transform hierarchy
 * Locators creation with different baking animation modes
