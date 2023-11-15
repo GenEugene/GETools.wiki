@@ -1,6 +1,6 @@
 Main Maya python commands
 
-cmds.evaluator(name = "cache", enable = 0)
+Cached Playback turn off - cmds.evaluator(name = "cache", enable = 0)
 
 ### Most useful
 * [cmds.select()](https://help.autodesk.com/cloudhelp/2019/ENU/Maya-Tech-Docs/CommandsPython/select.html)
