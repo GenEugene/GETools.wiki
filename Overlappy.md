@@ -24,18 +24,18 @@
 * https://www.youtube.com/watch?v=BTBZgLYO6eo&feature=youtu.be&t=490
 
 ### Backlog
-Save preferences to file and load from file
-Cleaner button if scene has garbage from script
-Selection sets
-Loop mode upgrade
-Skip every N object in hierarchy
-Values presets
-Gravity ignore, vector, value
-Twist mode
-Follicle logic
-Point locks - none/base/tip/both
-Stepped mode - create follicle rig, waiting prefs, bake to layer
-Dynamic options (gravity, collision, etc)
-Add collision to mesh button
-nParticle Live mode
-Follicle Live mode
+* Save preferences to file and load from file
+* Cleaner button if scene has garbage from script
+* Selection sets
+* Loop mode upgrade
+* Skip every N object in hierarchy
+* Values presets
+* Gravity ignore, vector, value
+* Twist mode
+* Follicle logic
+* Point locks - none/base/tip/both
+* Stepped mode - create follicle rig, waiting prefs, bake to layer
+* Dynamic options (gravity, collision, etc)
+* Add collision to mesh button
+* nParticle Live mode
+* Follicle Live mode
