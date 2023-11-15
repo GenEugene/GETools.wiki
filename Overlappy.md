@@ -33,7 +33,6 @@
 * Skip every N object in hierarchy
 * Values presets
 * Gravity ignore, vector, value
-* Twist mode
 * Follicle logic
 * Point locks - none/base/tip/both
 * Stepped mode - create follicle rig, waiting prefs, bake to layer
