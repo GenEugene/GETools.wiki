@@ -15,5 +15,3 @@
 ### Support project
 * Paypal - https://paypal.me/EugeneGataulin
 * Gumroad - https://app.gumroad.com/geneugene
-
-***
