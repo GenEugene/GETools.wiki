@@ -1,4 +1,5 @@
 ### Support project
+* Patreon - https://patreon.com/geneugene
 * Paypal - https://paypal.me/EugeneGataulin
 * Gumroad - https://app.gumroad.com/geneugene
 
