@@ -6,7 +6,6 @@
 * [Artstation](https://www.artstation.com/geneugene)
 * [Sketchfab](https://sketchfab.com/geneugene)
 
-### Other
 * [Instagram](https://www.instagram.com/myname_eugene)
 * [Twitter](https://twitter.com/EugeneGataulin)
 * [Discord](https://discord.gg/heMxJhTqCz)
