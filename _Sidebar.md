@@ -1,13 +1,13 @@
-# Other links
-* [Readme](https://github.com/GenEugene/Overlappy#readme)
-* [Progress](https://github.com/GenEugene/Overlappy/projects/1)
-* [Issues](https://github.com/GenEugene/Overlappy/issues)
-* [Mile: Reconstruct](https://github.com/GenEugene/Overlappy/milestone/1)
-* [Mile: New features](https://github.com/GenEugene/Overlappy/milestone/2)
+### Social
+* Linkedin - https://www.linkedin.com/in/geneugene
+* GitHub - https://github.com/GenEugene/GETools
+* Gumroad - https://app.gumroad.com/geneugene
+* Youtube - https://youtube.com/@EugeneGataulin
+* Artstation - https://www.artstation.com/geneugene
+* Sketchfab - https://sketchfab.com/geneugene
 
-# Other links
-* [Readme](https://github.com/GenEugene/Overlappy#readme)
-* [Progress](https://github.com/GenEugene/Overlappy/projects/1)
-* [Issues](https://github.com/GenEugene/Overlappy/issues)
-* [Mile: Reconstruct](https://github.com/GenEugene/Overlappy/milestone/1)
-* [Mile: New features](https://github.com/GenEugene/Overlappy/milestone/2)
+### Other
+* Instagram - https://www.instagram.com/myname_eugene
+* Twitter - https://twitter.com/EugeneGataulin
+* Discord - https://discord.gg/heMxJhTqCz
+* Steam Page - https://store.steampowered.com/app/2551010/HEXAGOLD/
