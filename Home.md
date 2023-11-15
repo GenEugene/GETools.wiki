@@ -17,3 +17,5 @@
 * Gumroad - https://app.gumroad.com/geneugene
 
 ***
+
+[Discussions](https://github.com/GenEugene/GETools/discussions)
