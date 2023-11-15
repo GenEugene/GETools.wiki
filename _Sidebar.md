@@ -1,4 +1,4 @@
-### Social
+### Social links
 * [Linkedin](https://www.linkedin.com/in/geneugene)
 * [GitHub](https://github.com/GenEugene/GETools)
 * [Gumroad](https://app.gumroad.com/geneugene)
