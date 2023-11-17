@@ -1,6 +1,7 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/3)
 
 ### Features
+* Print Selected To Console
 * Select Transform hierarchy
 * Locators creation with different baking animation modes
   * Instant bake animation to locators
