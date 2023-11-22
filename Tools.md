@@ -3,6 +3,8 @@
 ### Features
 * Print Selected To Console
 * Select Transform hierarchy
+
+### Locators
 * Locators creation with different baking animation modes
   * Instant bake animation to locators
   * Reconstrain original object to baked locator
