@@ -1,6 +1,6 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/3)
 
-### Features
+### Select
 * Print Selected To Console
 * Select Transform hierarchy
 
