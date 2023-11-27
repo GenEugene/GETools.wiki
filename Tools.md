@@ -18,7 +18,7 @@
 
 ### Baking
 * Bake Classic with cut option
-* Bake Custom (alternative baking, works with additional layers)
+* Bake Custom with cut option (alternative baking, works with additional layers)
 * Bake Selected objects by last object (keep relative positions)
 
 ### Animation
