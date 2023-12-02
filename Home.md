@@ -7,7 +7,7 @@
 
 ### Read information about modules
 * Tools - https://github.com/GenEugene/GETools/wiki/Tools
-* Rigging - 
+* Rigging - https://github.com/GenEugene/GETools/wiki/Rigging
 * Center Of Mass - https://github.com/GenEugene/GETools/wiki/Center-Of-Mass
 * Overlappy - https://github.com/GenEugene/GETools/wiki/Overlappy
 * Experimental - https://github.com/GenEugene/GETools/wiki/Experimental
