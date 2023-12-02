@@ -26,8 +26,6 @@
 * `Delete Animation` - delete all animation on selected objects
 * `Delete Key Range` - delete key range on selected objects
 * `Delete Nonkeyable Keys` - delete Nonkeyable keys on selected objects
-
-### Timeline
 * `<<` - 
 * `<` - 
 * `>` - 
