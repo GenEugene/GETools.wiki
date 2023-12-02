@@ -1,15 +1,15 @@
 ### File
-* Reload Scene
-* Exit Maya
-* Restart GETOOLS
-* Close GETOOLS
+* `Reload Scene`
+* `Exit Maya`
+* `Restart GETOOLS`
+* `Close GETOOLS`
 
 ### Display
 * Collapse/Expand buttons for top level modules
 * Docking window buttons
 
 ### Utils
-* Print Selected Objects To Console
+* `Print Selected Objects To Console`
 
 ### Help
 * General links with information and version history
