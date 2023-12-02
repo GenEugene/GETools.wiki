@@ -1,8 +1,8 @@
 ### File
-* `Reload Scene` - 
-* `Exit Maya` - 
-* `Restart GETOOLS` - 
-* `Close GETOOLS` - 
+* `Reload Scene` - force reload current scene without save pop-up
+* `Exit Maya` - force exit Maya without save pop-up
+* `Restart GETOOLS` - just restart script, reset all settings to default
+* `Close GETOOLS` - completely close script. If you just close docked window GETOOLS still will be working on background.
 
 ### Display
 * `Collapse All` - collapse all top level modules
@@ -12,7 +12,7 @@
 * `Undock` - undock window completely. The same as drag docked window.
 
 ### Utils
-* `Print Selected Objects To Console`
+* `Print Selected Objects To Console` - just print all selected objects to console and count them
 
 ### Help
 * General links with information and version history
