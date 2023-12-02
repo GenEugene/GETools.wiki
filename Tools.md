@@ -7,6 +7,13 @@
 * `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated
 * `Sub Locator` - Create an extra locator inside the main locator for additional local control
 * `Locator Size` - Initial size of locator
+* `Locator` - 
+* `Locators Match` - 
+* `Locators Parent` - 
+* `Locators Bake` - 
+* `Locators Bake + Reverse` - 
+* `Locators Relative` - 
+* `Locators Relative + Reverse` - 
 
 ### Baking
 * Bake Classic with cut option
