@@ -14,7 +14,7 @@
 * `Experimental` - https://github.com/GenEugene/GETools/wiki/Experimental
 
 ### Other
-* `MEL and Python Scripting References` - https://github.com/GenEugene/GETools/wiki/MEL-and-Python-Scripting
+* `MEL and Python Scripting References` - https://github.com/GenEugene/GETools/wiki/MEL-and-Python-Scripting-References
 
 ***
 ### Feedback
