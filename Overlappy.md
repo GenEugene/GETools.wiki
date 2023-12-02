@@ -44,13 +44,13 @@
 * `Clean` - 
 
 ### PARTICLE ATTRIBUTES
-* `Clean` - 
-* `Clean` - 
-* `Clean` - 
-* `Clean` - 
-* `Clean` - 
-* `Clean` - 
-* `Clean` - 
+* `Radius` - 
+* `Conserve` - 
+* `Drag` - 
+* `Damp` - 
+* `G.Smooth` - 
+* `G.Weight` - 
+* `Time Scale` - 
 
 ### PARTICLE OFFSET
 * `Mirror X` - 
