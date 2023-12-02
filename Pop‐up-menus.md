@@ -7,7 +7,7 @@
 ### Display
 
 ### Utils
-* Print Selected To Console
+* Print Selected Objects To Console
 
 ### Help
 
