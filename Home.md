@@ -6,7 +6,7 @@
 ***
 
 ### Read information about features
-* `Menu` - https://github.com/GenEugene/GETools/wiki/Pop%E2%80%90up-menus
+* `Menu` - https://github.com/GenEugene/GETools/wiki/Menu
 * `Tools` - https://github.com/GenEugene/GETools/wiki/Tools
 * `Rigging` - https://github.com/GenEugene/GETools/wiki/Rigging
 * `Center Of Mass` - https://github.com/GenEugene/GETools/wiki/Center-Of-Mass
