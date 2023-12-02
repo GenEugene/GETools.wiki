@@ -1,7 +1,7 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/3)
 
 ### Select
-* `Select Transform Hierarchy` (works for all selected objects)
+* `Select Transform Hierarchy` - Select all children "transform" objects. Works with multiple selected objects.
 
 ### Locators
 * `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated
