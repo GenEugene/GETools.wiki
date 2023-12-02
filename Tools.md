@@ -16,9 +16,11 @@
 * `Locators Relative + Reverse` - 
 
 ### Baking
-* Bake Classic with cut option
-* Bake Custom with cut option (alternative baking, works with additional layers)
-* Bake Selected objects by last object (keep relative positions)
+* `Bake Classic` - 
+* `Bake Classic Cut Outer` - 
+* `Bake Custom` - alternative baking, works with additional layers
+* `Bake Custom Cut Outer` - 
+* `Bake Selected By Last Object` - keep relative positions
 
 ### Animation
 * Delete all animation on selected objects
