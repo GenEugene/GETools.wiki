@@ -23,9 +23,20 @@
 * `Bake Selected By Last Object` - keep relative positions
 
 ### Animation
-* Delete all animation on selected objects
-* Delete key range on selected objects
-* Delete Nonkeyable keys on selected objects
+* `Delete Animation` - delete all animation on selected objects
+* `Delete Key Range` - delete key range on selected objects
+* `Delete Nonkeyable Keys` - delete Nonkeyable keys on selected objects
+
+### Timeline
+* `<<` - 
+* `<` - 
+* `>` - 
+* `>>` - 
+* `OUTER` - 
+* `INNER` - 
+* `FOCUS` - 
+
+### ___
 * Timeline range manipulator
   * Set minimal inner/outer and maximum inner/outer time range
   * Fast expand inner range to outer
