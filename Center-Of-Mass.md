@@ -3,8 +3,6 @@
 ### Description
 Super useful tool for Center of mass analyze and manipulations. You can rebake any object relative to center mass and then change animation directly on center of mass, so other objects will be automatically counter animated.
 
-***
-
 ### Features
 * Point Constrain based
 * Extra projections on XYZ planes
@@ -12,6 +10,23 @@ Super useful tool for Center of mass analyze and manipulations. You can rebake a
 * Custom weights
 * Ability to animate weights to achieve specific goals like lifting heavy objects
 * Fast baking tools to be focused on animation
+
+***
+
+### SETUP
+* `CREATE` - 
+* `ACTIVATE` - 
+* `SELECT` - 
+* `CLEAN` - 
+* `PROJECTOR YZ` - 
+* `PROJECTOR XZ` - 
+* `PROJECTOR XY` - 
+
+### WEIGHTS
+* `0-100` - 
+* `Bodyparts` - 
+
+### BAKING
 
 ***
 
