@@ -1,9 +1,12 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/3)
 
 ### Select
-* Select Transform hierarchy
+* `Select Transform Hierarchy` (works for all selected objects)
 
 ### Locators
+* `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated
+* `Sub Locator` - Create an extra locator inside the main locator for additional local control
+
 * Locators creation with different baking animation modes
   * Instant bake animation to locators
   * Reconstrain original object to baked locator
