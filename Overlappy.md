@@ -9,13 +9,34 @@
 * Hierarchy mode
 * Loop mode
 
-***
-
 ### Planned features
 * Scale bake
 * Baking on additive layers
 * Twist simulation support
 * Collisions
+
+***
+
+### Menu
+* `Edit`
+* `Select`
+
+### BUTTONS
+* `SETUP` - 
+* `DELETE` - 
+* `TRANSLATION` - 
+  * `translate with offset` - 
+* `ROTATION` - 
+* `COMBO` - 
+  * `rotate + translate` - 
+
+### LAYERS
+
+### OPTIONS
+
+### PARTICLE ATTRIBUTES
+
+### PARTICLE OFFSET
 
 ***
 
