@@ -53,8 +53,12 @@
 * `Clean` - 
 
 ### PARTICLE OFFSET
-* `Clean` - 
-* `Clean` - 
+* `Mirror X` - 
+* `Mirror Y` - 
+* `Mirror Z` - 
+* `Move X` - 
+* `Move Y` - 
+* `Move Z` - 
 
 ***
 
