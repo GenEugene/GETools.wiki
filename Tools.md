@@ -6,10 +6,7 @@
 ### Locators
 * `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated
 * `Sub Locator` - Create an extra locator inside the main locator for additional local control
-
-* Locators creation with different baking animation modes
-  * Instant bake animation to locators
-  * Reconstrain original object to baked locator
+* `Locator Size` - Initial size of locator
 
 ### Baking
 * Bake Classic with cut option
