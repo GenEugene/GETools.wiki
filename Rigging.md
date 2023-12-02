@@ -7,10 +7,6 @@
 * `Scale` - 
 * `Aim` - 
 
-* Multiple Rotate Order visibility edit
-* Multiple Joint Segment Scale Compensate edit
-* Multiple Joint Draw Style edit
-
 ### Utils
 * `Rotate Order SHOW` - 
 * `Rotate Order HIDE` - 
