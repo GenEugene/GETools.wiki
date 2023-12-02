@@ -27,6 +27,12 @@ Super useful tool for Center of mass analyze and manipulations. You can rebake a
 * `Bodyparts` - 
 
 ### BAKING
+* `BAKE TO COM` - 
+* `BAKE + LINK` - 
+* `BAKE ORIGINAL` - 
+* `LINK` - 
+* `LINK OFFSET` - 
+* `SELECT ROOT` - 
 
 ***
 
