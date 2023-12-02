@@ -31,12 +31,30 @@
   * `rotate + translate` - 
 
 ### LAYERS
+* `Delete BaseAnimation Layer` - 
+* `Delete Temp Layer` - 
+* `Move To Safe Layer` - 
+* `Delete Safe Layer` - 
+* `Move To Temp Layer` - 
 
 ### OPTIONS
+* `Hierarchy` - 
+* `Layer` - 
+* `Loop` - 
+* `Clean` - 
 
 ### PARTICLE ATTRIBUTES
+* `Clean` - 
+* `Clean` - 
+* `Clean` - 
+* `Clean` - 
+* `Clean` - 
+* `Clean` - 
+* `Clean` - 
 
 ### PARTICLE OFFSET
+* `Clean` - 
+* `Clean` - 
 
 ***
 
