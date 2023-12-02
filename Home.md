@@ -5,7 +5,7 @@
 
 ***
 
-### Read information about modules
+### Read information about features
 * Tools - https://github.com/GenEugene/GETools/wiki/Tools
 * Rigging - https://github.com/GenEugene/GETools/wiki/Rigging
 * Center Of Mass - https://github.com/GenEugene/GETools/wiki/Center-Of-Mass
