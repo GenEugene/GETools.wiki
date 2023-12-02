@@ -35,9 +35,3 @@
 * `OUTER` - 
 * `INNER` - 
 * `FOCUS` - 
-
-### ___
-* Timeline range manipulator
-  * Set minimal inner/outer and maximum inner/outer time range
-  * Fast expand inner range to outer
-  * Fast cut outer range to inner
