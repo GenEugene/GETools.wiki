@@ -7,13 +7,13 @@
 * `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated
 * `Sub Locator` - Create an extra locator inside the main locator for additional local control
 * `Locator Size` - Initial size of locator
-* `Locator` - 
-* `Locators Match` - 
-* `Locators Parent` - 
-* `Locators Bake` - 
-* `Locators Bake + Reverse` - 
-* `Locators Relative` - 
-* `Locators Relative + Reverse` - 
+* `Locator` - create new locator on the world origin
+* `Locators Match` - create and match locators to selected objects
+* `Locators Parent` - create and parent constraint locators to selected objects
+* `Locators Bake` - create locators on selected objects and bake animation
+* `Locators Bake + Reverse` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators
+* `Locators Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators
+* `Locators Relative + Reverse` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators. Right click allows you to bake the same operation but with constrained last object
 
 ### Baking
 * `Bake Classic` - 
