@@ -38,10 +38,10 @@
 * `Move To Temp Layer` - Move Safe layer sublayers to Temp layer
 
 ### OPTIONS
-* `Hierarchy` - 
-* `Layer` - 
-* `Loop` - 
-* `Clean` - 
+* `Hierarchy` - Bake simulation for all child hierarhy of selected objects
+* `Layer` - Bake animation into override layers. If turned off animation will be baked directly to selected objects
+* `Loop` - Use for cycles. Important to have cycle constant animation curves
+* `Clean` - Remove particle setup after baking end
 
 ### PARTICLE ATTRIBUTES
 * `Radius` - 
