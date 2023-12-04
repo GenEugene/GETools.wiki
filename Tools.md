@@ -26,10 +26,10 @@
 * `Delete Animation` - delete all animation on selected objects
 * `Delete Key Range` - delete key range on selected objects
 * `Delete Nonkeyable Keys` - delete Nonkeyable keys on selected objects
-* `<<` - 
-* `<` - 
-* `>` - 
-* `>>` - 
-* `OUTER` - 
-* `INNER` - 
-* `FOCUS` - 
+* `<<` - Set minimal outer timeline value
+* `<` - Set minimal inner timeline value
+* `>` - Set maximum inner timeline value
+* `>>` - Set maximum outer timeline value
+* `OUTER` - Expand timeline range to outer range
+* `INNER` - Expand timeline range to inner range
+* `FOCUS` - Set timeline inner range on selected range by mouse
