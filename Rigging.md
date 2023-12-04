@@ -8,10 +8,10 @@
 * `Aim` - [IN DEVELOPMENT] Aim constrain. All selected objects will be constrained to last selected object
 
 ### Utils
-* `Rotate Order SHOW` - 
-* `Rotate Order HIDE` - 
-* `Segment Scale Compensate ON` - 
-* `Segment Scale Compensate OFF` - 
-* `Joint BONE` - 
-* `Joint HIDDEN` - 
-* `Copy Skin Weights From Last Selected` - 
+* `Rotate Order SHOW` - Show rotate order attribute in channel box for all selected objects
+* `Rotate Order HIDE` - Hide rotate order attribute in channel box for all selected objects
+* `Segment Scale Compensate ON` - Activate segment scale compensate attribute for all selected joints
+* `Segment Scale Compensate OFF` - Deactivate segment scale compensate attribute for all selected joints
+* `Joint BONE` - Bone selected joints draw style
+* `Joint HIDDEN` - Hidden selected joints draw style
+* `Copy Skin Weights From Last Selected` - Copy skin weights from last selected object to all other selected objects
