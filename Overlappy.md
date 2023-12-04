@@ -44,21 +44,21 @@
 * `Clean` - Remove particle setup after baking end
 
 ### PARTICLE ATTRIBUTES
-* `Radius` - 
-* `Conserve` - 
-* `Drag` - 
-* `Damp` - 
-* `G.Smooth` - 
-* `G.Weight` - 
-* `Time Scale` - 
+* `Radius` - Particle Radius
+* `Conserve` - Particle Conserve
+* `Drag` - Particle Drag
+* `Damp` - Particle Damp
+* `G.Smooth` - Particle Goal Smooth
+* `G.Weight` - Particle Goal Weight
+* `Time Scale` - Nucleus Time Scale
 
 ### PARTICLE OFFSET
-* `Mirror X` - 
-* `Mirror Y` - 
-* `Mirror Z` - 
-* `Move X` - 
-* `Move Y` - 
-* `Move Z` - 
+* `Mirror X` - Mirror particle offset value to opposite
+* `Mirror Y` - Mirror particle offset value to opposite
+* `Mirror Z` - Mirror particle offset value to opposite
+* `Move X` - Move particle from original object. Important to use offset for Rotation baking
+* `Move Y` - Move particle from original object. Important to use offset for Rotation baking
+* `Move Z` - Move particle from original object. Important to use offset for Rotation baking
 
 ***
 
