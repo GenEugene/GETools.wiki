@@ -22,9 +22,9 @@
 * `Select`
 
 ### BUTTONS
-* `SETUP` - 
-* `DELETE` - 
-* `TRANSLATION` - 
+* `SETUP` - Create particle rig for first selected object. Use this step for setup settings. Setup runs every time for each selected object.
+* `DELETE` - Delete particle rig if exists
+* `TRANSLATION` - Bake simulation for translation attributes
   * `translate with offset` - 
 * `ROTATION` - 
 * `COMBO` - 
