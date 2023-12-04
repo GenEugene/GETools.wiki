@@ -25,10 +25,10 @@
 * `SETUP` - Create particle rig for first selected object. Use this step for setup settings. Setup runs every time for each selected object.
 * `DELETE` - Delete particle rig if exists
 * `TRANSLATION` - Bake simulation for translation attributes
-  * `translate with offset` - 
-* `ROTATION` - 
-* `COMBO` - 
-  * `rotate + translate` - 
+  * `translate with offset` - Bake simulation for translation attributes with offset
+* `ROTATION` - Bake simulation for rotation attributes
+* `COMBO` - Bake translation and rotation in order
+  * `rotate + translate` - Bake rotation and translation in order
 
 ### LAYERS
 * `Delete BaseAnimation Layer` - 
