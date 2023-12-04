@@ -16,11 +16,11 @@
 * `Locators Relative + Reverse` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators. Right click allows you to bake the same operation but with constrained last object
 
 ### Baking
-* `Bake Classic` - 
-* `Bake Classic Cut Outer` - 
-* `Bake Custom` - alternative baking, works with additional layers
-* `Bake Custom Cut Outer` - 
-* `Bake Selected By Last Object` - keep relative positions
+* `Bake Classic` - Regular maya bake "Edit/Keys/Bake Simulation"
+* `Bake Classic Cut Outer` - Regular maya bake "Edit/Keys/Bake Simulation". Keys outside of time range or selected range will be removed
+* `Bake Custom` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers
+* `Bake Custom Cut Outer` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers. Keys outside of time range or selected range will be removed
+* `Bake Selected By Last Object` - Bake selected objects relative to the last selected object as if they were constrained
 
 ### Animation
 * `Delete Animation` - delete all animation on selected objects
