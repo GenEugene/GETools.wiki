@@ -31,11 +31,11 @@
   * `rotate + translate` - Bake rotation and translation in order
 
 ### LAYERS
-* `Delete BaseAnimation Layer` - 
-* `Delete Temp Layer` - 
-* `Move To Safe Layer` - 
-* `Delete Safe Layer` - 
-* `Move To Temp Layer` - 
+* `Delete BaseAnimation Layer` - All animation layers will be deleted
+* `Delete Temp Layer` - Only Temp layer and child layers will be deleted
+* `Move To Safe Layer` - Move Temp layer sublayers to Safe layer
+* `Delete Safe Layer` - Only Safe layer and child layers will be deleted
+* `Move To Temp Layer` - Move Safe layer sublayers to Temp layer
 
 ### OPTIONS
 * `Hierarchy` - 
