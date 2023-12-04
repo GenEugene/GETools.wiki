@@ -14,13 +14,13 @@ Super useful tool for Center of mass analyze and manipulations. You can rebake a
 ***
 
 ### SETUP
-* `CREATE` - 
-* `ACTIVATE` - 
-* `SELECT` - 
-* `CLEAN` - 
-* `PROJECTOR YZ` - 
-* `PROJECTOR XZ` - 
-* `PROJECTOR XY` - 
+* `CREATE` - Create center of mass object. It's just a simple joint that temporary stored in memory.
+* `ACTIVATE` - Make selected center of mass object as active. Useful if you have more than one center of mass object or if you closed script or Maya. Center of mass must be activated if you want to use other features from script
+* `SELECT` - Select current activated center of mass object
+* `CLEAN` - Delete center of mass object
+* `PROJECTOR YZ` - Create extra object projected from center of mass to YZ plane
+* `PROJECTOR XZ` - Create extra object projected from center of mass to XZ plane
+* `PROJECTOR XY` - Create extra object projected from center of mass to XY plane
 
 ### WEIGHTS
 * `0-100` - 
