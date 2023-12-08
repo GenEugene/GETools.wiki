@@ -23,8 +23,8 @@ Super useful tool for Center of mass analyze and manipulations. You can rebake a
 * `PROJECTOR XY` - Create extra object projected from center of mass to XY plane
 
 ### WEIGHTS
-* `0-100` - 
-* `Bodyparts` - 
+* `0-100` - Custom weight from 0 to 100. Use it if you need specific value of constraint weights. Also you can find red point constraint node inside Center Of Mass object and change / animate weights manually.
+* `Bodyparts` - Approximate weight as percentage. In sum all weights should give 100%.
 
 ### BAKING
 * `BAKE TO COM` - Bake selected objects as locators relative to the center of mass object.
