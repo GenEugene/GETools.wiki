@@ -32,13 +32,13 @@
 * `Delete Animation` - Delete all animation on selected objects
 * `Delete Key Range` - Delete key range on selected objects
 * `Delete Nonkeyable` - Delete Nonkeyable keys on selected objects
-* `Delete Static` - 
-* `Euler Filter` - 
-* `Constant` - 
-* `Linear` - 
-* `Cycle` - 
-* `Offset` - 
-* `Oscillate` - 
+* `Delete Static` - Delete all static curves on selected
+* `Euler Filter` - Filter curve by euler filter. Fix some curve issues
+* `Constant` - Set Curve pre/post Infinity to Constant
+* `Linear` - Set Curve pre/post Infinity to Linear
+* `Cycle` - Set Curve pre/post Infinity to Cycle
+* `Offset` - Set Curve pre/post Infinity to Cycle Offset
+* `Oscillate` - Set Curve pre/post Infinity to Oscillate
 * `<<` - Set minimal outer timeline value
 * `<` - Set minimal inner timeline value
 * `>` - Set maximum inner timeline value
