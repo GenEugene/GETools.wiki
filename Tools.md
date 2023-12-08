@@ -34,7 +34,14 @@
 ### Animation
 * `Delete Animation` - Delete all animation on selected objects
 * `Delete Key Range` - Delete key range on selected objects
-* `Delete Nonkeyable Keys` - Delete Nonkeyable keys on selected objects
+* `Delete Nonkeyable` - Delete Nonkeyable keys on selected objects
+* `Delete Static` - 
+* `Euler Filter` - 
+* `Constant` - 
+* `Linear` - 
+* `Cycle` - 
+* `Offset` - 
+* `Oscillate` - 
 * `<<` - Set minimal outer timeline value
 * `<` - Set minimal inner timeline value
 * `>` - Set maximum inner timeline value
