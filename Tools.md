@@ -13,8 +13,8 @@
 * `Locators Bake` - Create locators on selected objects and bake animation
 * `Locators Bake + Reverse` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators
 * `Locators Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators
-* `Locators Relative + Reverse` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators. Right click allows you to bake the same operation but with constrained last object
-  * `Skip last object constraint` - 
+* `Locators Relative + Reverse` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators.
+  * `Skip last object constraint` - Right click allows you to bake the same operation but with constrained last object.
 * `-X` -
 * `+X` -
 * `-Y` -
