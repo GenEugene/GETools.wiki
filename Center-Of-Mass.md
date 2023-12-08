@@ -27,12 +27,12 @@ Super useful tool for Center of mass analyze and manipulations. You can rebake a
 * `Bodyparts` - 
 
 ### BAKING
-* `BAKE TO COM` - 
-* `BAKE + LINK` - 
-* `BAKE ORIGINAL` - 
-* `LINK` - 
-* `LINK OFFSET` - 
-* `SELECT ROOT` - 
+* `BAKE TO COM` - Bake selected objects as locators relative to the center of mass object.
+* `BAKE + LINK` - Bake selected objects as locators relative to the center of mass object. After bake constrain selected objects back to locators.
+* `BAKE ORIGINAL` - Bake animation back to original objects from locators.
+* `LINK` - Constrain cached objects to baked locators.
+* `LINK OFFSET` - Constrain cached objects to baked locators. Use maintain offset to keep transform difference.
+* `SELECT ROOT` - Select root locator if exists.
 
 ***
 
