@@ -12,7 +12,9 @@
 * `Undock` - undock window completely. The same as drag docked window.
 
 ### Utils
+* `Select Transform Hierarchy` - 
 * `Print Selected Objects To Console` - just print all selected objects to console and count them
+* `Open Colors Palette` - 
 
 ### Help
 * General links with information and version history
