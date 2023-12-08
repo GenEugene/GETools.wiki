@@ -12,14 +12,14 @@
 * `Locators Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators
 * `Locators Relative + Reverse` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators.
   * `Skip last object constraint` - Right click allows you to bake the same operation but with constrained last object.
-* `-X` -
-* `+X` -
-* `-Y` -
-* `+Y` -
-* `-Z` -
-* `+Z` -
-  * `without reverse constraint` -
-* `Distance` -
+* `-X` - Bake locators for Aim Space Switching on -X axis
+* `+X` - Bake locators for Aim Space Switching on +X axis
+* `-Y` - Bake locators for Aim Space Switching on -Y axis
+* `+Y` - Bake locators for Aim Space Switching on +Y axis
+* `-Z` - Bake locators for Aim Space Switching on -Z axis
+* `+Z` - Bake locators for Aim Space Switching on +Z axis
+  * `without reverse constraint` - 
+* `Distance` - Locator Aim distance from original object. Need to use non-zero value
 
 ### Baking
 * `Bake Classic` - Regular maya bake "Edit/Keys/Bake Simulation"
