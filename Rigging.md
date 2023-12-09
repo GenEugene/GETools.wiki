@@ -5,7 +5,7 @@
 * `Point` - Point constrain. All selected objects will be constrained to last selected object
 * `Orient` - Orient constrain. All selected objects will be constrained to last selected object
 * `Scale` - Scale constrain. All selected objects will be constrained to last selected object
-* `Aim` - [IN DEVELOPMENT] Aim constrain. All selected objects will be constrained to last selected object
+* `Aim` - `[IN DEVELOPMENT]` Aim constrain. All selected objects will be constrained to last selected object
 * `Delete Constraints` - Delete all constraints on selected objects
 
 ### Utils
