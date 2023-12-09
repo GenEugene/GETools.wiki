@@ -13,9 +13,6 @@
 * `Overlappy` - https://github.com/GenEugene/GETools/wiki/Overlappy
 * `Experimental` - https://github.com/GenEugene/GETools/wiki/Experimental
 
-### Other
-* `MEL and Python Scripting References` - https://github.com/GenEugene/GETools/wiki/MEL-and-Python-Scripting-References
-
 ***
 ### Feedback
 * `Write your ideas` - https://github.com/GenEugene/GETools/discussions/categories/ideas
