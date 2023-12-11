@@ -1,4 +1,4 @@
-### Support project
+### Support project if you like project (this affects the frequency of updates and increasing my motivation to add new features)
 * `Patreon` - https://patreon.com/geneugene
 * `Paypal` - https://paypal.me/EugeneGataulin
 * `Gumroad` - https://app.gumroad.com/geneugene
