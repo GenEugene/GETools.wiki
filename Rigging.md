@@ -1,3 +1,5 @@
+## [List of tasks](https://github.com/GenEugene/GETools/milestone/6)
+
 ### Constraints
 * `Reverse` - Reverse the direction of operation from last to first selected
 * `Maintain` - Use maintain offset
