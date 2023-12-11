@@ -2,7 +2,6 @@
 * `Paypal` - https://paypal.me/EugeneGataulin
 * `Patreon` - https://patreon.com/geneugene
 * `Gumroad` - https://app.gumroad.com/geneugene
-
 ***
 
 ### Read information about features
