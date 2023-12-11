@@ -1,6 +1,6 @@
 ### Support project if you like it
-* `Patreon` - https://patreon.com/geneugene
 * `Paypal` - https://paypal.me/EugeneGataulin
+* `Patreon` - https://patreon.com/geneugene
 * `Gumroad` - https://app.gumroad.com/geneugene
 
 ***
