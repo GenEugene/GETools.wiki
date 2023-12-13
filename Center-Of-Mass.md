@@ -9,7 +9,7 @@ Super useful tool for Center of mass analyze and manipulations. You can rebake a
 * Humanoid weights preset
 * Custom weights
 * Ability to animate weights to achieve specific goals like lifting heavy objects
-* Fast baking tools to be focused on animation
+* Fast rebaking tools for focusing on animation
 
 ***
 
