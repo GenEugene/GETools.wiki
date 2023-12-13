@@ -24,7 +24,7 @@ Super useful tool for Center of mass analyze and manipulations. You can rebake a
 
 ### WEIGHTS
 * `Disconnect from Center Of Mass` - `[v0.0.12]` Disconnect selected objects from Center Of Mass
-* `1-10` - Custom weight from 0 to 100. Use it if you need specific value of constraint weights. Also you can find red point constraint node inside Center Of Mass object and change / animate weights manually.
+* `1-10` - Custom weights. Use it if you need specific value of constraint weights. Also you can find red point constraint node inside Center Of Mass object and change / animate weights manually.
 * `Bodyparts` - Approximate weight as percentage. In sum all weights should give 100%.
 
 ### BAKING
