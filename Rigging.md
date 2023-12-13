@@ -8,7 +8,7 @@
 * `Orient` - Orient constrain. All selected objects will be constrained to last selected object
 * `Scale` - Scale constrain. All selected objects will be constrained to last selected object
 * `Aim` - `[IN DEVELOPMENT]` Aim constrain. All selected objects will be constrained to last selected object
-* `Disconnect` - Disconnect targets objects from last selected object. They will be deleted from constraint attributes.
+* `Disconnect` - `[v0.0.12]` Disconnect targets objects from last selected object. They will be deleted from constraint attributes.
 * `Delete Constraints` - Delete all constraints on selected objects
 
 ### Utils
