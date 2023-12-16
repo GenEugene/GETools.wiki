@@ -22,10 +22,10 @@
   * `Reset Settings` - Reset all setting in Overlappy.
 * `Select`
   * `Object` - Select objects what been used for created rig.
-  * `Particle` - 
-  * `Nucleus` - 
-  * `Target Locator` - 
-  * `Aim Locator` - 
+  * `Particle` - Select particle object if exists.
+  * `Nucleus` - Select nucleus object if exists.
+  * `Target Locator` - Select target locator object if exists.
+  * `Aim Locator` - Select aim locator object if exists.
 
 ### BUTTONS
 * `SETUP` - Create particle rig for first selected object. Use this step for setup settings. Setup runs every time for each selected object.
@@ -37,34 +37,30 @@
   * `rotate + translate` - Bake rotation and translation in order
 
 ### LAYERS
-* `Delete BaseAnimation Layer` - All animation layers will be deleted
-* `Delete Temp Layer` - Only Temp layer and child layers will be deleted
-* `Move To Safe Layer` - Move Temp layer sublayers to Safe layer
-* `Delete Safe Layer` - Only Safe layer and child layers will be deleted
-* `Move To Temp Layer` - Move Safe layer sublayers to Temp layer
+* `Delete "BaseAnimation" Layer` - All animation layers will be deleted.
+* `Delete Temp Layer` - Only Temp layer and child layers will be deleted.
+* `Move To Safe Layer` - Move Temp layer sublayers to Safe layer.
+* `Delete Safe Layer` - Only Safe layer and child layers will be deleted.
+* `Move To Temp Layer` - Move Safe layer sublayers to Temp layer.
 
 ### OPTIONS
-* `Hierarchy` - Bake simulation for all child hierarhy of selected objects
-* `Layer` - Bake animation into override layers. If turned off animation will be baked directly to selected objects
-* `Loop` - Use for cycles. Important to have cycle constant animation curves
-* `Clean` - Remove particle setup after baking end
+* `Hierarchy` - Bake simulation for all child hierarchy of selected objects.
+* `Layer` - Bake animation into override layers. If turned off animation will be baked directly to selected objects.
+* `Loop` - Use for cycles. Important to have cycle constant animation curves.
+* `Clean` - Remove particle setup after baking end.
 
 ### PARTICLE ATTRIBUTES
-* `Radius` - Particle Radius
-* `Conserve` - Particle Conserve
-* `Drag` - Particle Drag
-* `Damp` - Particle Damp
-* `G.Smooth` - Particle Goal Smooth
-* `G.Weight` - Particle Goal Weight
-* `Time Scale` - Nucleus Time Scale
+* `Radius` - Particle Radius.
+* `Conserve` - Particle Conserve.
+* `Drag` - Particle Drag.
+* `Damp` - Particle Damp.
+* `G.Smooth` - Particle Goal Smooth.
+* `G.Weight` - Particle Goal Weight.
+* `Time Scale` - Nucleus Time Scale.
 
 ### PARTICLE OFFSET
-* `Mirror X` - Mirror particle offset value to opposite
-* `Mirror Y` - Mirror particle offset value to opposite
-* `Mirror Z` - Mirror particle offset value to opposite
-* `Move X` - Move particle from original object. Important to use offset for Rotation baking
-* `Move Y` - Move particle from original object. Important to use offset for Rotation baking
-* `Move Z` - Move particle from original object. Important to use offset for Rotation baking
+* `Mirror X, Y, Z` - Mirror particle offset value to opposite.
+* `Move X, Y, Z` - Move particle from original object. Important to use offset for Rotation baking.
 
 ***
 
