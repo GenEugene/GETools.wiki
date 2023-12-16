@@ -18,6 +18,8 @@
 * `Report a problem` - https://github.com/GenEugene/GETools/discussions/categories/report-a-problem
 
 ***
+### Alternative ways to download GETools
+* `Gumroad` - https://gumroad.com/l/iCNa
 * `Itch.io` - https://geneugene.itch.io/getools
 
 ***
