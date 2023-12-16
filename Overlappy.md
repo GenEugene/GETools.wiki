@@ -17,9 +17,15 @@
 
 ***
 
-### Menu
+### MENU
 * `Edit`
+  * `Reset Settings` - Reset all setting in Overlappy.
 * `Select`
+  * `Object` - Select objects what been used for created rig.
+  * `Particle` - 
+  * `Nucleus` - 
+  * `Target Locator` - 
+  * `Aim Locator` - 
 
 ### BUTTONS
 * `SETUP` - Create particle rig for first selected object. Use this step for setup settings. Setup runs every time for each selected object.
