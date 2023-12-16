@@ -9,6 +9,7 @@
   * `Locator` - Create new locator on the world origin.
   * `Match` - Create and match locators to selected objects.
   * `Parent` - Create and parent constraint locators to selected objects.
+* Space Switching
   * `PIN` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators.
     * `without reverse constraint` - do not constrain original object to created locator.
   * `Pin POS` - the same as "PIN" but only for translations.
