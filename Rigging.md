@@ -1,21 +1,24 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/6)
 
-### Constraints
-* `Reverse` - Reverse the direction of operation from last to first selected
-* `Maintain` - Use maintain offset
-* `Parent` - Parent constrain. All selected objects will be constrained to last selected object
-* `Point` - Point constrain. All selected objects will be constrained to last selected object
-* `Orient` - Orient constrain. All selected objects will be constrained to last selected object
-* `Scale` - Scale constrain. All selected objects will be constrained to last selected object
-* `Aim` - `[IN DEVELOPMENT]` Aim constrain. All selected objects will be constrained to last selected object
-* `Disconnect` - `[v0.0.12]` Disconnect targets objects from last selected object. They will be deleted from constraint attributes.
-* `Delete Constraints` - Delete all constraints on selected objects
+### CONSTRAINTS
+* `Reverse` - Reverse the direction of operation from last to first selected.
+* `Maintain` - Use maintain offset.
+* `Parent` - Parent constrain. All selected objects will be constrained to last selected object.
+* `Point` - Point constrain. All selected objects will be constrained to last selected object.
+* `Orient` - Orient constrain. All selected objects will be constrained to last selected object.
+* `Scale` - Scale constrain. All selected objects will be constrained to last selected object.
+* `Aim` - `[IN DEVELOPMENT]` Aim constrain. All selected objects will be constrained to last selected object.
+* `Disconnect` - Disconnect targets objects from last selected object. They will be deleted from constraint attributes.
+* `Delete Constraints` - Delete all constraints on selected objects.
 
-### Utils
-* `Rotate Order SHOW` - Show rotate order attribute in channel box for all selected objects
-* `Rotate Order HIDE` - Hide rotate order attribute in channel box for all selected objects
-* `Segment Scale Compensate ON` - Activate segment scale compensate attribute for all selected joints
-* `Segment Scale Compensate OFF` - Deactivate segment scale compensate attribute for all selected joints
-* `Joint BONE` - Bone selected joints draw style
-* `Joint HIDDEN` - Hidden selected joints draw style
-* `Copy Skin Weights From Last Selected` - Copy skin weights from last selected object to all other selected objects
+### UTILS
+* ROTATE ORDER
+  * `Rotate Order SHOW` - Show rotate order attribute in channel box for all selected objects.
+  * `Rotate Order HIDE` - Hide rotate order attribute in channel box for all selected objects.
+* JOINT ATTRIBUTES
+  * `Segment Scale Compensate ON` - Activate segment scale compensate attribute for all selected joints.
+  * `Segment Scale Compensate OFF` - Deactivate segment scale compensate attribute for all selected joints.
+  * `Joint BONE` - Bone selected joints draw style.
+  * `Joint HIDDEN` - Hidden selected joints draw style.
+* SKINNING
+  * `Copy Skin Weights From Last Selected` - Copy skin weights from last selected object to all other selected objects.
