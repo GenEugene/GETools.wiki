@@ -17,10 +17,10 @@
   * `Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators.
     * `skip last object reverse constraint` - ignoring last object constraining.
     * `without reverse constraint` - do not constrain original object to created locator.
-* Aim
-  * `-X, +X, -Y, +Y, -Z, +Z` - Bake locators for Aim Space Switching on selected axis and add reverse constraint
-    * `without reverse constraint` - bake the same locator but without reverse constraint
-  * `Distance` - Locator Aim distance from original object. Need to use non-zero value
+  * Aim
+    * `-X, +X, -Y, +Y, -Z, +Z` - Bake locators for Aim Space Switching on selected axis and add reverse constraint
+      * `without reverse constraint` - bake the same locator but without reverse constraint
+    * `Distance` - Locator Aim distance from original object. Need to use non-zero value
 
 ### Baking
 * `1, 2, 3, 4, <, >` - Baking sample rate, keys will be baked with each N key. Default value is 1. Minimal value is 0.001.
