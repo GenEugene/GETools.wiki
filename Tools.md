@@ -11,22 +11,22 @@
   * `Parent` - Create and parent constraint locators to selected objects.
 * SPACE SWITCHING
   * `PIN` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators.
-    * `without reverse constraint` - do not constrain original object to created locator.
-  * `Pin POS` - the same as "PIN" but only for translations.
-  * `Pin ROT` - the same as "PIN" but only for rotations.
+    * `without reverse constraint` - Do not constrain original object to created locator.
+  * `Pin POS` - The same as "PIN" but only for translations.
+  * `Pin ROT` - The same as "PIN" but only for rotations.
   * `Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators.
-    * `skip last object reverse constraint` - ignoring last object constraining.
-    * `without reverse constraint` - do not constrain original object to created locator.
+    * `skip last object reverse constraint` - Ignoring last object constraining.
+    * `without reverse constraint` - Do not constrain original object to created locator.
   * AIM
-    * `-X, +X, -Y, +Y, -Z, +Z` - Bake locators for Aim Space Switching on selected axis and add reverse constraint
-      * `without reverse constraint` - bake the same locator but without reverse constraint
-    * `Distance` - Locator Aim distance from original object. Need to use non-zero value
+    * `-X, +X, -Y, +Y, -Z, +Z` - Bake locators for Aim Space Switching on selected axis and add reverse constraint.
+      * `without reverse constraint` - Bake the same locator but without reverse constraint.
+    * `Distance` - Locator Aim distance from original object. Need to use non-zero value.
 
 ### BAKING
 * `1, 2, 3, 4, <, >` - Baking sample rate, keys will be baked with each N key. Default value is 1. Minimal value is 0.001.
 * CLASSIC
-  * `Bake Classic` - Regular maya bake "Edit/Keys/Bake Simulation. Use sample rate."
-  * `Bake Classic Cut Outer` - Regular maya bake "Edit/Keys/Bake Simulation". Use sample rate. Keys outside of time range or selected range will be removed
+  * `Bake Classic` - Regular maya bake "Edit/Keys/Bake Simulation". Use sample rate.
+  * `Bake Classic Cut Outer` - Regular maya bake "Edit/Keys/Bake Simulation". Use sample rate. Keys outside of time range or selected range will be removed.
 * CUSTOM
   * `Bake Custom` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers. Doesn't support Sample Rate.
   * `Bake Custom Cut Outer` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers. Keys outside of time range or selected range will be removed. Doesn't support Sample Rate.
@@ -34,23 +34,23 @@
 
 ### ANIMATION
 * DELETE KEYS
-  * `Delete Animation` - Delete all animation on selected objects
-  * `Delete Key Range` - Delete key range on selected objects
-  * `Delete Nonkeyable` - Delete Nonkeyable keys on selected objects
-  * `Delete Static` - Delete all static curves on selected
+  * `Delete Animation` - Delete all animation on selected objects.
+  * `Delete Key Range` - Delete key range on selected objects.
+  * `Delete Nonkeyable` - Delete Nonkeyable keys on selected objects.
+  * `Delete Static` - Delete all static curves on selected.
 * CURVE FUNCTIONS
-  * `Euler Filter` - Filter curve by euler filter. Fix some curve issues
+  * `Euler Filter` - Filter curve by euler filter. Fix some curve issues.
 * INFINITY
-  * `Constant` - Set Curve pre/post Infinity to Constant
-  * `Linear` - Set Curve pre/post Infinity to Linear
-  * `Cycle` - Set Curve pre/post Infinity to Cycle
-  * `Offset` - Set Curve pre/post Infinity to Cycle Offset
-  * `Oscillate` - Set Curve pre/post Infinity to Oscillate
+  * `Constant` - Set Curve pre/post Infinity to Constant.
+  * `Linear` - Set Curve pre/post Infinity to Linear.
+  * `Cycle` - Set Curve pre/post Infinity to Cycle.
+  * `Offset` - Set Curve pre/post Infinity to Cycle Offset.
+  * `Oscillate` - Set Curve pre/post Infinity to Oscillate.
 * TIMELINE
-  * `<<` - Set minimal outer timeline value
-  * `<` - Set minimal inner timeline value
-  * `>` - Set maximum inner timeline value
-  * `>>` - Set maximum outer timeline value
-  * `OUTER` - Expand timeline range to outer range
-  * `INNER` - Expand timeline range to inner range
-  * `FOCUS` - Set timeline inner range on selected range by mouse
+  * `<<` - Set minimal outer timeline value.
+  * `<` - Set minimal inner timeline value.
+  * `>` - Set maximum inner timeline value.
+  * `>>` - Set maximum outer timeline value.
+  * `OUTER` - Expand timeline range to outer range.
+  * `INNER` - Expand timeline range to inner range.
+  * `FOCUS` - Set timeline inner range on selected range by mouse.
