@@ -1,20 +1,23 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/3)
 
 ### Locators
-* `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated
-* `Sub Locator` - Create an extra locator inside the main locator for additional local control
-* `Locator Size` - Initial size of locator
-* `Locator` - Create new locator on the world origin
-* `Locators Match` - Create and match locators to selected objects
-* `Locators Parent` - Create and parent constraint locators to selected objects
-* `Locators Bake` - Create locators on selected objects and bake animation
-* `Locators Bake + Reverse` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators
-* `Locators Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators
-* `Locators Relative + Reverse` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators.
+* Settings
+  * `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated
+  * `Sub Locator` - Create an extra locator inside the main locator for additional local control
+  * `Locator Size` - Initial size of new created locators
+* Create
+  * `Locator` - Create new locator on the world origin
+  * `Match` - Create and match locators to selected objects
+  * `Parent` - Create and parent constraint locators to selected objects
+  * `PIN` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators
+    * `without reverse constraint` - do not constrain original object to created locator
+  * `Locators Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators
+  * `Locators Relative + Reverse` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators.
   * `Skip last object constraint` - Right click allows you to bake the same operation but with constrained last object.
-* `-X, +X, -Y, +Y, -Z, +Z` - Bake locators for Aim Space Switching on selected axis and add reverse constraint
-  * `without reverse constraint` - bake the same locator but without reverse constraint
-* `Distance` - Locator Aim distance from original object. Need to use non-zero value
+* Aim
+  * `-X, +X, -Y, +Y, -Z, +Z` - Bake locators for Aim Space Switching on selected axis and add reverse constraint
+    * `without reverse constraint` - bake the same locator but without reverse constraint
+  * `Distance` - Locator Aim distance from original object. Need to use non-zero value
 
 ### Baking
 * `1, 2, 3, 4, <, >` - Baking sample rate, keys will be baked with each N key. Default value is 1. Minimal value is 0.001.
