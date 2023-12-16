@@ -1,6 +1,6 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/3)
 
-### Locators
+### LOCATORS
 * SETTINGS
   * `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated.
   * `Sub Locator` - Create an extra locator inside the main locator for additional local control.
@@ -22,7 +22,7 @@
       * `without reverse constraint` - bake the same locator but without reverse constraint
     * `Distance` - Locator Aim distance from original object. Need to use non-zero value
 
-### Baking
+### BAKING
 * `1, 2, 3, 4, <, >` - Baking sample rate, keys will be baked with each N key. Default value is 1. Minimal value is 0.001.
 * CLASSIC
   * `Bake Classic` - Regular maya bake "Edit/Keys/Bake Simulation. Use sample rate."
@@ -32,7 +32,7 @@
   * `Bake Custom Cut Outer` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers. Keys outside of time range or selected range will be removed. Doesn't support Sample Rate.
 * `Bake Selected By Last Object` - Bake selected objects relative to the last selected object as if they were constrained. Use sample rate.
 
-### Animation
+### ANIMATION
 * DELETE KEYS
   * `Delete Animation` - Delete all animation on selected objects
   * `Delete Key Range` - Delete key range on selected objects
