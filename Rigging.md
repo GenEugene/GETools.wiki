@@ -1,15 +1,18 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/6)
 
 ### CONSTRAINTS
-* `Reverse` - Reverse the direction of operation from last to first selected.
-* `Maintain` - Use maintain offset.
-* `Parent` - Parent constrain. All selected objects will be constrained to last selected object.
-* `Point` - Point constrain. All selected objects will be constrained to last selected object.
-* `Orient` - Orient constrain. All selected objects will be constrained to last selected object.
-* `Scale` - Scale constrain. All selected objects will be constrained to last selected object.
-* `Aim` - `[IN DEVELOPMENT]` Aim constrain. All selected objects will be constrained to last selected object.
-* `Disconnect` - Disconnect targets objects from last selected object. They will be deleted from constraint attributes.
-* `Delete Constraints` - Delete all constraints on selected objects.
+* SETTINGS
+  * `Reverse` - Reverse the direction of operation from last to first selected.
+  * `Maintain` - Use maintain offset.
+* CREATE
+  * `Parent` - Parent constrain. All selected objects will be constrained to last selected object.
+  * `Point` - Point constrain. All selected objects will be constrained to last selected object.
+  * `Orient` - Orient constrain. All selected objects will be constrained to last selected object.
+  * `Scale` - Scale constrain. All selected objects will be constrained to last selected object.
+  * `Aim` - `[IN DEVELOPMENT]` Aim constrain. All selected objects will be constrained to last selected object.
+* DELETE
+  * `Disconnect` - Disconnect targets objects from last selected object. They will be deleted from constraint attributes.
+  * `Delete Constraints` - Delete all constraints on selected objects.
 
 ### UTILS
 * ROTATE ORDER
