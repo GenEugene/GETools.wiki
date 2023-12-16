@@ -2,19 +2,20 @@
 
 ### Locators
 * Settings
-  * `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated
-  * `Sub Locator` - Create an extra locator inside the main locator for additional local control
-  * `Locator Size` - Initial size of new created locators
+  * `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated.
+  * `Sub Locator` - Create an extra locator inside the main locator for additional local control.
+  * `Locator Size` - Initial size of new created locators.
 * Create
-  * `Locator` - Create new locator on the world origin
-  * `Match` - Create and match locators to selected objects
-  * `Parent` - Create and parent constraint locators to selected objects
-  * `PIN` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators
-    * `without reverse constraint` - do not constrain original object to created locator
-  * `Pin POS` - the same as "PIN" but only for translations
-  * `Pin ROT` - the same as "PIN" but only for rotations
-  * `Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators
-    * `Skip last object constraint` - Right click allows you to bake the same operation but with constrained last object.
+  * `Locator` - Create new locator on the world origin.
+  * `Match` - Create and match locators to selected objects.
+  * `Parent` - Create and parent constraint locators to selected objects.
+  * `PIN` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators.
+    * `without reverse constraint` - do not constrain original object to created locator.
+  * `Pin POS` - the same as "PIN" but only for translations.
+  * `Pin ROT` - the same as "PIN" but only for rotations.
+  * `Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators.
+    * `skip last object reverse constraint` - ignoring last object constraining.
+    * `without reverse constraint` - do not constrain original object to created locator.
 * Aim
   * `-X, +X, -Y, +Y, -Z, +Z` - Bake locators for Aim Space Switching on selected axis and add reverse constraint
     * `without reverse constraint` - bake the same locator but without reverse constraint
