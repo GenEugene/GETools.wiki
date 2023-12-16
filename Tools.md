@@ -11,9 +11,10 @@
   * `Parent` - Create and parent constraint locators to selected objects
   * `PIN` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators
     * `without reverse constraint` - do not constrain original object to created locator
-  * `Locators Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators
-  * `Locators Relative + Reverse` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators.
-  * `Skip last object constraint` - Right click allows you to bake the same operation but with constrained last object.
+  * `Pin POS` - the same as "PIN" but only for translations
+  * `Pin ROT` - the same as "PIN" but only for rotations
+  * `Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators
+    * `Skip last object constraint` - Right click allows you to bake the same operation but with constrained last object.
 * Aim
   * `-X, +X, -Y, +Y, -Z, +Z` - Bake locators for Aim Space Switching on selected axis and add reverse constraint
     * `without reverse constraint` - bake the same locator but without reverse constraint
