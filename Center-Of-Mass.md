@@ -15,15 +15,13 @@ Super useful tool for Center of mass analyze and manipulations. You can rebake a
 
 ### SETUP
 * `CREATE` - Create center of mass object. It's just a simple joint that temporary stored in memory.
-* `ACTIVATE` - Make selected center of mass object as active. Useful if you have more than one center of mass object or if you closed script or Maya. Center of mass must be activated if you want to use other features from script
-* `SELECT` - Select current activated center of mass object
-* `CLEAN` - Delete center of mass object
-* `PROJECTOR YZ` - Create extra object projected from center of mass to YZ plane
-* `PROJECTOR XZ` - Create extra object projected from center of mass to XZ plane
-* `PROJECTOR XY` - Create extra object projected from center of mass to XY plane
+* `ACTIVATE` - Make selected center of mass object as active. Useful if you have more than one center of mass object or if you closed script or Maya. Center of mass must be activated if you want to use other features from script.
+* `SELECT` - Select current activated center of mass object.
+* `CLEAN` - Delete center of mass object.
+* `PROJECTOR YZ, XZ, XY` - Create extra object projected from center of mass to specific plane.
 
 ### WEIGHTS
-* `Disconnect from Center Of Mass` - Disconnect selected objects from Center Of Mass
+* `Disconnect from Center Of Mass` - Disconnect selected objects from Center Of Mass.
 * `1-10` - Custom weights. Use it if you need specific value of constraint weights. Also you can find red point constraint node inside Center Of Mass object and change / animate weights manually.
 * `Bodyparts` - Approximate weight as percentage. In sum all weights should give 100%.
 
