@@ -17,12 +17,12 @@
 * `Distance` - Locator Aim distance from original object. Need to use non-zero value
 
 ### Baking
-* `1, 2, 3, 4, <, >` - `[v0.0.12]` Baking sample rate, keys will be baked with each N key. Default value is 1. Minimal value is 0.001.
-* `Bake Classic` - Regular maya bake "Edit/Keys/Bake Simulation"
-* `Bake Classic Cut Outer` - Regular maya bake "Edit/Keys/Bake Simulation". Keys outside of time range or selected range will be removed
-* `Bake Custom` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers
-* `Bake Custom Cut Outer` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers. Keys outside of time range or selected range will be removed
-* `Bake Selected By Last Object` - Bake selected objects relative to the last selected object as if they were constrained
+* `1, 2, 3, 4, <, >` - Baking sample rate, keys will be baked with each N key. Default value is 1. Minimal value is 0.001.
+* `Bake Classic` - Regular maya bake "Edit/Keys/Bake Simulation. Use sample rate."
+* `Bake Classic Cut Outer` - Regular maya bake "Edit/Keys/Bake Simulation". Use sample rate. Keys outside of time range or selected range will be removed
+* `Bake Custom` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers. Doesn't support Sample Rate.
+* `Bake Custom Cut Outer` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers. Keys outside of time range or selected range will be removed. Doesn't support Sample Rate.
+* `Bake Selected By Last Object` - Bake selected objects relative to the last selected object as if they were constrained. Use sample rate.
 
 ### Animation
 * `Delete Animation` - Delete all animation on selected objects
