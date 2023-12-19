@@ -92,3 +92,6 @@
   - Layer
     - Allows to bake simulation to override animation layer.
     - Deactivated layer checkbox will cause baking simulation directly to selected objects to BaseAnimation layer.
+  - Loop
+    - Best option for cycles.
+    - Current version only works with cycled animation, be sure that you use cycle infinity on your curves.
