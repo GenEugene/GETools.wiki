@@ -9,12 +9,6 @@
 * Hierarchy mode
 * Loop mode
 
-### Planned features
-* Scale bake
-* Baking on additive layers
-* Twist simulation support
-* Collisions
-
 ***
 
 ### MENU
@@ -69,21 +63,3 @@
 * https://www.youtube.com/watch?v=BTBZgLYO6eo&feature=youtu.be&t=490
 * https://www.highend3d.com/maya/script/overlappy-for-maya-105076
 * https://around-the-corner.typepad.com/adn/2019/04/cached-playback-issues-and-their-workarounds.html
-
-***
-
-### Backlog
-* Save preferences to file and load from file
-* Cleaner button if scene has garbage from script
-* Selection sets
-* Loop mode upgrade
-* Skip every N object in hierarchy
-* Values presets
-* Gravity ignore, vector, value
-* Follicle logic
-* Point locks - none/base/tip/both
-* Stepped mode - create follicle rig, waiting prefs, bake to layer
-* Dynamic options (gravity, collision, etc)
-* Add collision to mesh button
-* nParticle Live mode
-* Follicle Live mode
