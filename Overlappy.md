@@ -70,10 +70,14 @@
 - Setup
   - This is unnecessarily step, it give you an idea how simulation looks like. It's a simple way to test simulation before baking.
   - Press Delete to remove all temporary setup, you don't need to keep this setup in your scene, it will be created each time for simulation needs.
-
 - Translation
   - Select objects you want
   - Press Translation button to start baking simulation
+  - Objects will we baked one by one in the order of selection
+- Rotation
+  - It's important to tweak offsets first.
+  - Go to Particle Offset section and move sliders axis you need.
+  - Use mirror checkboxes to flip values
 
 
 You need to specify offset axis and distance for use rotation overlaps.
