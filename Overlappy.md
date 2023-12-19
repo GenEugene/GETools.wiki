@@ -71,16 +71,16 @@
   - This is unnecessarily step, it give you an idea how simulation looks like. It's a simple way to test simulation before baking.
   - Press Delete to remove all temporary setup, you don't need to keep this setup in your scene, it will be created each time for simulation needs.
 - Translation
-  - Select objects you want
-  - Press Translation button to start baking simulation
-  - Objects will we baked one by one in the order of selection
+  - Select objects you want.
+  - Press Translation button to start baking simulation.
+  - Objects will we baked one by one in the order of selection.
 - Rotation
   - It's important to tweak offsets first.
     - Press Setup button to see particle sample. Tweak radius if it too small or big.
     - Go to Particle Offset section and move sliders axis you need.
     - Use mirror checkboxes to flip values if needed.
     - Particle should have distance from original object, if there are no distance, rotation will not be baked.
-  - After offset tweaks you can bake Rotation as Translations, just select all objects in order and press Rotation button
+  - After offset tweaks you can bake Rotations as Translations, just select all objects in order and press Rotation button.
 - Combo
   - Simple idea - use Translation + Rotation for each object
   - You can do it manually if you bake Translation and Rotation in order.
