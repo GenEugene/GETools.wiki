@@ -79,6 +79,5 @@
     - Press Setup button to see particle sample. Tweak radius if it too small or big.
     - Go to Particle Offset section and move sliders axis you need.
     - Use mirror checkboxes to flip values if needed.
-
-You need to specify offset axis and distance for use rotation overlaps.
-In the bottom part of script you can find Offset settings.
+    - Particle should have distance from original object, if there are no distance, rotation will not be baked.
+  - After offset tweaks you can bake Rotation as Translations, just select all objects in order and press Rotation button
