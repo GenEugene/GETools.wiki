@@ -69,6 +69,7 @@
 ### USE SCENARIO
 - Setup
   - This is unnecessarily step, it give you an idea how simulation looks like. It's a simple way to test simulation before baking.
+  - Press Delete to remove all temporary setup, you don't need to keep this setup in your scene, it will be created each time for simulation needs.
 
 - Translation
   - Select objects you want
