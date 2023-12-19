@@ -85,3 +85,10 @@
   - Simple idea - use Translation + Rotation for each object
   - You can do it manually if you bake Translation and Rotation in order.
   - The reason why this separate button exists, if I need to bake Translation + Rotation for bunch of selected objects, it's just easier to bake many objects.
+- Options
+  - Hierarchy
+    - Automatically bake simulation for all children.
+    - Do not recommended to use it by default.
+  - Layer
+    - Allows to bake simulation to override animation layer.
+    - Deactivated layer checkbox will cause baking simulation directly to selected objects to BaseAnimation layer.
