@@ -81,3 +81,7 @@
     - Use mirror checkboxes to flip values if needed.
     - Particle should have distance from original object, if there are no distance, rotation will not be baked.
   - After offset tweaks you can bake Rotation as Translations, just select all objects in order and press Rotation button
+- Combo
+  - Simple idea - use Translation + Rotation for each object
+  - You can do it manually if you bake Translation and Rotation in order.
+  - The reason why this separate button exists, if I need to bake Translation + Rotation for bunch of selected objects, it's just easier to bake many objects.
