@@ -63,3 +63,17 @@
 * https://www.youtube.com/watch?v=BTBZgLYO6eo&feature=youtu.be&t=490
 * https://www.highend3d.com/maya/script/overlappy-for-maya-105076
 * https://around-the-corner.typepad.com/adn/2019/04/cached-playback-issues-and-their-workarounds.html
+
+***
+
+### USE SCENARIO
+- Setup
+  - This is unnecessarily step, it give you an idea how simulation looks like. It's a simple way to test simulation before baking.
+
+- Translation
+  - Select objects you want
+  - Press Translation button to start baking simulation
+
+
+You need to specify offset axis and distance for use rotation overlaps.
+In the bottom part of script you can find Offset settings.
