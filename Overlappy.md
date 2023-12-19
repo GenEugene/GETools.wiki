@@ -76,9 +76,9 @@
   - Objects will we baked one by one in the order of selection
 - Rotation
   - It's important to tweak offsets first.
-  - Go to Particle Offset section and move sliders axis you need.
-  - Use mirror checkboxes to flip values
-
+    - Press Setup button to see particle sample. Tweak radius if it too small or big.
+    - Go to Particle Offset section and move sliders axis you need.
+    - Use mirror checkboxes to flip values if needed.
 
 You need to specify offset axis and distance for use rotation overlaps.
 In the bottom part of script you can find Offset settings.
