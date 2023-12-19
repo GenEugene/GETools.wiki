@@ -95,3 +95,6 @@
   - Loop
     - Best option for cycles.
     - Current version only works with cycled animation, be sure that you use cycle infinity on your curves.
+  - Clean
+    - Need for cleaning rig after simulation done.
+    - Rig deleted after each simulation done, in uncheck this option then after baking you will see particle setup and you need manually delete it by Delete button or select on Outlined and delete as regular objects.
