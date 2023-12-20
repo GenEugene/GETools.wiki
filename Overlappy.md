@@ -75,7 +75,7 @@
   - Press Translation button to start baking simulation.
   - Objects will we baked one by one in the order of selection.
 - Rotation
-  - It's important to tweak offsets first.
+  - It's important to tweak offsets first and don't use 0 values.
     - Press Setup button to see particle sample. Tweak radius if it too small or big.
     - Go to Particle Offset section and move sliders axis you need.
     - Use mirror checkboxes to flip values if needed.
