@@ -100,7 +100,7 @@
     - Rig deleted after each simulation done, in uncheck this option then after baking you will see particle setup and you need manually delete it by Delete button or select on Outlined and delete as regular objects.
 - Particle Attributes
   - Radius affects only visual size of particle. Adjust it if particle is too small or big.
-  - All other attributes taken from particle simulation setting, nucleus and goal.
+  - All other attributes taken from particle simulation settings, nucleus and particle goal node.
     - Start from using default values and then try to change G.Weight, Time Scale and G.Smooth.
     - If you need more control, try to change Damp and Drag.
     - In the end you can try to use Conserve attribute if you like this effect.
