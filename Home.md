@@ -8,8 +8,8 @@
 * `Menu` - https://github.com/GenEugene/GETools/wiki/Menu
 * `Tools` - https://github.com/GenEugene/GETools/wiki/Tools
 * `Rigging` - https://github.com/GenEugene/GETools/wiki/Rigging
-* `Center Of Mass` - https://github.com/GenEugene/GETools/wiki/Center-Of-Mass
 * `Overlappy` - https://github.com/GenEugene/GETools/wiki/Overlappy
+* `Center Of Mass` - https://github.com/GenEugene/GETools/wiki/Center-Of-Mass
 * `Experimental` - https://github.com/GenEugene/GETools/wiki/Experimental
 
 ***
