@@ -61,7 +61,6 @@
 ### USEFUL LINKS
 * https://vimeo.com/196234485
 * https://www.youtube.com/watch?v=BTBZgLYO6eo&feature=youtu.be&t=490
-* https://www.highend3d.com/maya/script/overlappy-for-maya-105076
 * https://around-the-corner.typepad.com/adn/2019/04/cached-playback-issues-and-their-workarounds.html
 
 ***
