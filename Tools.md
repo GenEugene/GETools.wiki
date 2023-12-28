@@ -2,10 +2,7 @@
 
 ### LOCATORS
 * SIZE
-  * `50%` - 
-  * `90%` - 
-  * `110%` - 
-  * `200%` - 
+  * `50%`, `90%`, `110%`, `200%` - Multiply scale of selected locators by selected percentage.
   * `GET` - 
   * `SET` - 
 * SETTINGS
