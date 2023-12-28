@@ -18,7 +18,7 @@
 * `Open Colors Palette` - Create separate window with color samples that used in GETools.
 
 ### TO SHELF
-Here you can find all functions which can be saved to your current shelf. Just find what you need and press button. Button will be created and function will be stored inside. After that you can copy code from button and put it to your hotkey.
+* Here you can find all functions which can be saved to your current shelf. Just find what you need and press button. Button will be created and function will be stored inside. After that you can copy code from button and put it to your hotkey.
 
 ### HELP
 * General links with information and version history
