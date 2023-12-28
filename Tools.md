@@ -1,6 +1,13 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/3)
 
 ### LOCATORS
+* SIZE
+  * `50%` - 
+  * `90%` - 
+  * `110%` - 
+  * `200%` - 
+  * `GET` - 
+  * `SET` - 
 * SETTINGS
   * `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated.
   * `Sub Locator` - Create an extra locator inside the main locator for additional local control.
