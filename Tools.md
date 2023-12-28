@@ -19,8 +19,8 @@
 * SPACE SWITCHING
   * `PIN` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators.
     * `without reverse constraint` - Do not constrain original object to created locator.
-  * `Pin POS` - The same as "PIN" but only for translations.
-  * `Pin ROT` - The same as "PIN" but only for rotations.
+    * `Pin POS` - The same as "PIN" but only for translations.
+    * `Pin ROT` - The same as "PIN" but only for rotations.
   * `Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators.
     * `skip last object reverse constraint` - Ignoring last object constraining.
     * `without reverse constraint` - Do not constrain original object to created locator.
