@@ -35,8 +35,13 @@
   * `Bake Classic` - Regular maya bake "Edit/Keys/Bake Simulation". Use sample rate.
     * `Custom` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers. Doesn't support Sample Rate.
   * `Bake Classic Cut Out` - Regular maya bake "Edit/Keys/Bake Simulation". Use sample rate. Keys outside of time range or selected range will be removed.
-    * `Bake Custom Cut Outer` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers. Keys outside of time range or selected range will be removed. Doesn't support Sample Rate.
-* `Bake Selected By Last Object` - Bake selected objects relative to the last selected object as if they were constrained. Use sample rate.
+    * `Custom` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers. Keys outside of time range or selected range will be removed. Doesn't support Sample Rate.
+* `By Last` - Bake selected objects relative to the last selected object as if they were constrained. Use sample rate.
+* `BL-POS` - Only for position. Bake selected objects relative to the last selected object as if they were constrained. Use sample rate.
+* `BL-ROT` - Only for rotation. Bake selected objects relative to the last selected object as if they were constrained. Use sample rate.
+* `World` - Bake selected objects relative to the world.
+* `W-POS` - Only for position. Bake selected objects relative to the world.
+* `W-ROT` - Only for rotation. Bake selected objects relative to the world.
 
 ### ANIMATION
 * DELETE KEYS
