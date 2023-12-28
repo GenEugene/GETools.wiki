@@ -56,12 +56,7 @@
   * `Offset` - Set Curve pre/post Infinity to Cycle Offset.
   * `Oscillate` - Set Curve pre/post Infinity to Oscillate.
 * OFFSET / DESYNC
-  * `<<<=` - 
-  * `<<=` - 
-  * `<=` - 
-  * `=>` - 
-  * `=>>` - 
-  * `=>>>` - 
+  * `<<<=`, `<<=`, `<=`, `=>`, `=>>`, `=>>>` - Move animation on selected objects in time. The animation will move relative to the index of the selected object. The best way to desync animation. Works with selection in the channel box.
 
 ### TIMELINE
 * `<<` - Set minimal outer timeline value.
