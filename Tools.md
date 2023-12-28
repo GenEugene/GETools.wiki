@@ -44,10 +44,9 @@
 
 ### ANIMATION
 * DELETE KEYS
-  * `Delete Animation` - Delete all animation on selected objects.
-  * `Delete Key Range` - Delete key range on selected objects.
-  * `Delete Nonkeyable` - Delete Nonkeyable keys on selected objects.
-  * `Delete Static` - Delete all static curves on selected.
+  * `DEL Animation` - Delete all animation on selected objects.
+  * `DEL Nonkeyable` - Delete Nonkeyable keys on selected objects.
+  * `DEL Static` - Delete all static curves on selected.
 * CURVE FUNCTIONS
   * `Euler Filter` - Filter curve by euler filter. Fix some curve issues.
 * INFINITY
@@ -56,11 +55,19 @@
   * `Cycle` - Set Curve pre/post Infinity to Cycle.
   * `Offset` - Set Curve pre/post Infinity to Cycle Offset.
   * `Oscillate` - Set Curve pre/post Infinity to Oscillate.
-* TIMELINE
-  * `<<` - Set minimal outer timeline value.
-  * `<` - Set minimal inner timeline value.
-  * `>` - Set maximum inner timeline value.
-  * `>>` - Set maximum outer timeline value.
-  * `OUTER` - Expand timeline range to outer range.
-  * `INNER` - Expand timeline range to inner range.
-  * `FOCUS` - Set timeline inner range on selected range by mouse.
+* OFFSET / DESYNC
+  * `<<<=` - 
+  * `<<=` - 
+  * `<=` - 
+  * `=>` - 
+  * `=>>` - 
+  * `=>>>` - 
+
+### TIMELINE
+* `<<` - Set minimal outer timeline value.
+* `<` - Set minimal inner timeline value.
+* `>` - Set maximum inner timeline value.
+* `>>` - Set maximum outer timeline value.
+* `OUTER` - Expand timeline range to outer range.
+* `INNER` - Expand timeline range to inner range.
+* `FOCUS` - Set timeline inner range on selected range by mouse.
