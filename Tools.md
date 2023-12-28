@@ -26,7 +26,7 @@
     * `without reverse constraint` - Do not constrain original object to created locator.
   * AIM
     * `-X, +X, -Y, +Y, -Z, +Z` - Bake locators for Aim Space Switching on selected axis and add reverse constraint.
-      * `without reverse constraint` - Bake the same locator but without reverse constraint.
+    * `r` - Alternative mode only for Rotation.
     * `Distance` - Locator Aim distance from original object. Need to use non-zero value.
 
 ### BAKING
