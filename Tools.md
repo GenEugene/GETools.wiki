@@ -3,8 +3,8 @@
 ### LOCATORS
 * SIZE
   * `50%`, `90%`, `110%`, `200%` - Multiply scale of selected locators by selected percentage.
-  * `GET` - 
-  * `SET` - 
+  * `GET` - Get approximated size of all selected locators.
+  * `SET` - Set size to all selected locators. Right click for specific scale values.
 * SETTINGS
   * `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated.
   * `Sub Locator` - Create an extra locator inside the main locator for additional local control.
