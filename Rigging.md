@@ -25,3 +25,8 @@
   * `Joint HIDDEN` - Hidden selected joints draw style.
 * SKINNING
   * `Copy Skin Weights From Last Selected` - Copy skin weights from last selected object to all other selected objects.
+
+### BLENDSHAPES
+* `Wraps` - Create a wrap deformer on selected objects. The last object used as a source deformation object.
+* `Reconstruct` - Reconstruct blendshapes on selected objects from the last selected object. The last object must have a blendshape node.
+* `Zero Weights` - Zero all blendshape weights on selected objects.
