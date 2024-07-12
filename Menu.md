@@ -20,6 +20,9 @@
 * `Print Blendshapes Names` - 
 * `Open Colors Palette` - Create separate window with color samples that used in GETools.
 
+### TOGGLE
+* Collection of buttons for toggling different object types in active viewport, for example joints, meshes, cameras and other.
+
 ### TO SHELF
 * Here you can find all functions which can be saved to your current shelf. Just find what you need and press button. Button will be created and function will be stored inside. After that you can copy code from button and put it to your hotkey.
 
