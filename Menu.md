@@ -31,6 +31,3 @@
 * Source
 * Contacts
 * Support
-
-### DEV
-* Different new tools that could be unstable. Need for testing and improving new features.
