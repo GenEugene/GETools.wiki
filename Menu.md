@@ -13,7 +13,7 @@
 
 ### UTILS
 * `Select Transform Hierarchy` - Select all children "transform" objects. Works with multiple selected objects.
-* `1.0.6` `Select Skinned Meshes Or Joints` - 
+* `Select Skinned Meshes Or Joints` - 
 * `Print Selected Objects To Console` - Print all selected objects to console and count them.
 * `Print channel box selected attributes` - Print channel box selected attributes to console.
 * `Print Blendshapes Base Nodes` - 
