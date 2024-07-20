@@ -29,4 +29,5 @@
 ### BLENDSHAPES
 * `Wraps` - Create a wrap deformer on selected objects. The last object used as a source deformation object.
 * `Reconstruct` - Reconstruct blendshapes on selected objects from the last selected object. The last object must have a blendshape node.
+* `Extract Shapes` - Extract blendshapes as duplicated meshes. Paint weights before extraction if needed.
 * `Zero Weights` - Zero all blendshape weights on selected objects.
