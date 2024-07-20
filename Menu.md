@@ -13,11 +13,11 @@
 
 ### UTILS
 * `Select Transform Hierarchy` - Select all children "transform" objects. Works with multiple selected objects.
-* `Select Skinned Meshes Or Joints` - 
+* `Select Skinned Meshes Or Joints`
 * `Print Selected Objects To Console` - Print all selected objects to console and count them.
 * `Print channel box selected attributes` - Print channel box selected attributes to console.
-* `Print Blendshapes Base Nodes` - 
-* `Print Blendshapes Names` - 
+* `Print Blendshapes Base Nodes`
+* `Print Blendshapes Names`
 * `Open Colors Palette` - Create separate window with color samples that used in GETools.
 
 ### TOGGLE
