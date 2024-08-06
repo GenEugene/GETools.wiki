@@ -29,8 +29,15 @@
   * Here you can find all functions which can be saved to your current shelf. Just find what you need and press button. Button will be created and function will be stored inside. After that you can copy code from button and put it to your hotkey.
 
 ### HELP
-* General links with information and version history
-* `Source`
-* `Contacts`
-* `Support`
+* `*About GETools`
+* `Version History`
+* `GitHub`
+* `Gumroad`
+* `Documentation`
+* `*Tutorial Video`
+* `Linkedin`
+* `YouTube`
+* `Discord`
+* `Share your ideas`
+* `Report a Problem`
 * `Change Icon` - toggle shelf button icon between default text and my face (for those who bored with default)
