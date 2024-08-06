@@ -29,12 +29,12 @@
   * Here you can find all functions which can be saved to your current shelf. Just find what you need and press button. Button will be created and function will be stored inside. After that you can copy code from button and put it to your hotkey.
 
 ### HELP
-* `*About GETools`
+* About GETools - still in progress
 * `Version History`
 * `GitHub`
 * `Gumroad`
 * `Documentation`
-* `*Tutorial Video`
+* Tutorial Video - still in progress
 * `Linkedin`
 * `YouTube`
 * `Discord`
