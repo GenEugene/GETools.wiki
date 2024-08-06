@@ -23,8 +23,10 @@
 ### TOGGLE
 * Collection of buttons for toggling different object types in active viewport, for example joints, meshes, cameras and other.
 
-### TO SHELF
-* Here you can find all functions which can be saved to your current shelf. Just find what you need and press button. Button will be created and function will be stored inside. After that you can copy code from button and put it to your hotkey.
+### OPTIONS
+* `Euler Filter After Baking` - apply euler filter on animation curves after any baking operation.
+* #### TO SHELF
+  * Here you can find all functions which can be saved to your current shelf. Just find what you need and press button. Button will be created and function will be stored inside. After that you can copy code from button and put it to your hotkey.
 
 ### HELP
 * General links with information and version history
