@@ -30,6 +30,7 @@
 
 ### HELP
 * General links with information and version history
-* Source
-* Contacts
-* Support
+* `Source`
+* `Contacts`
+* `Support`
+* `Change Icon` - toggle shelf button icon between default text and my face (for those who bored with default)
