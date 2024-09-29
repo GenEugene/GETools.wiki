@@ -15,11 +15,8 @@
 * `Edit`
   * `Reset Settings` - Reset all setting in Overlappy.
 * `Select`
-  * `Object` - Select objects what been used for created rig.
-  * `Particle` - Select particle object if exists.
-  * `Nucleus` - Select nucleus object if exists.
-  * `Target Locator` - Select target locator object if exists.
-  * `Aim Locator` - Select aim locator object if exists.
+  * `Nucleus` - Select nucleus objects if exists.
+  * `Particles` - Select particles objects if exists.
 
 ### BUTTONS
 * `SETUP` - Create particle rig for first selected object. Use this step for setup settings. Setup runs every time for each selected object.
