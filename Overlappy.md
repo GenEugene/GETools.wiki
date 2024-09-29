@@ -1,6 +1,6 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/1)
 
-### FEATURES
+# FEATURES
 * Works fast with all selected objects in order
 * nParticle based (full particle settings control)
 * Translate bake
@@ -11,7 +11,7 @@
 
 ***
 
-### MENU
+# MENU
 * `Edit`
   * `Reset Settings` - Reset all setting in Overlappy.
 * `Options`
@@ -24,7 +24,18 @@
   * `Nucleus` - Select nucleus objects if exists.
   * `Particles` - Select particles objects if exists.
 
-### BUTTONS
+# LAYERS
+* `Delete "BaseAnimation" Layer` - All animation layers will be deleted.
+* `Delete Temp Layer` - Only Temp layer and child layers will be deleted.
+* `Move To Safe Layer` - Move Temp layer sublayers to Safe layer.
+* `Delete Safe Layer` - Only Safe layer and child layers will be deleted.
+* `Move To Temp Layer` - Move Safe layer sublayers to Temp layer.
+
+# NUCLEUS PROPERTIES
+* `Time Scale` - Nucleus Time Scale.
+
+# PARTICLE SIMULATION
+### SETUP AND BAKE
 * `SETUP` - Create particle rig for first selected object. Use this step for setup settings. Setup runs every time for each selected object.
 * `DELETE` - Delete particle rig if exists.
 * `TRANSLATION` - Bake simulation for translation attributes.
@@ -33,36 +44,28 @@
 * `COMBO` - Bake translation and rotation in order.
   * `rotate + translate` - Bake rotation and translation in order.
 
-### LAYERS
-* `Delete "BaseAnimation" Layer` - All animation layers will be deleted.
-* `Delete Temp Layer` - Only Temp layer and child layers will be deleted.
-* `Move To Safe Layer` - Move Temp layer sublayers to Safe layer.
-* `Delete Safe Layer` - Only Safe layer and child layers will be deleted.
-* `Move To Temp Layer` - Move Safe layer sublayers to Temp layer.
-
-### PARTICLE ATTRIBUTES
-* `Radius` - Particle Radius.
-* `Conserve` - Particle Conserve.
-* `Drag` - Particle Drag.
-* `Damp` - Particle Damp.
-* `G.Smooth` - Particle Goal Smooth.
-* `G.Weight` - Particle Goal Weight.
-* `Time Scale` - Nucleus Time Scale.
-
-### PARTICLE OFFSET
+### AIM OFFSET
 * `Mirror X, Y, Z` - Mirror particle offset value to opposite.
 * `Move X, Y, Z` - Move particle from original object. Important to use offset for Rotation baking.
 
+### DYNAMIC PROPERTIES
+* `Radius` - Particle Radius.
+* `G.Smooth` - Particle Goal Smooth.
+* `G.Weight` - Particle Goal Weight.
+* `Conserve` - Particle Conserve.
+* `Drag` - Particle Drag.
+* `Damp` - Particle Damp.
+
 ***
 
-### USEFUL LINKS
+# USEFUL LINKS
 * https://vimeo.com/196234485
 * https://www.youtube.com/watch?v=BTBZgLYO6eo&feature=youtu.be&t=490
 * https://around-the-corner.typepad.com/adn/2019/04/cached-playback-issues-and-their-workarounds.html
 
 ***
 
-### USE SCENARIO
+# USE SCENARIO
 - Setup
   - This is unnecessarily step, it give you an idea how simulation looks like. It's a simple way to test simulation before baking.
   - Press Delete to remove all temporary setup, you don't need to keep this setup in your scene, it will be created each time for simulation needs.
