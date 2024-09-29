@@ -12,10 +12,16 @@
 * `Undock` - Undock window completely. The same as drag docked window.
 
 ### UTILS
-* `Select Transform Hierarchy` - Select all children "transform" objects. Works with multiple selected objects.
+* `Select Hierarchy` - Select all children objects. Works with multiple selected objects.
+* `Select Hierarchy Transform` - Select all children "transform" objects. Works with multiple selected objects.
 * `Select Skinned Meshes Or Joints`
+* `Save Pose To Shelf`
+* `Parent Shapes`
+* `Annotate Selected`
 * `Print Selected Objects To Console` - Print all selected objects to console and count them.
-* `Print channel box selected attributes` - Print channel box selected attributes to console.
+* `Print Animatable Attributes`
+* `Print Animatable Attributes With Shapes`
+* `Print Channel Box Selected Attributes` - Print channel box selected attributes to console.
 * `Print Blendshapes Base Nodes`
 * `Print Blendshapes Names`
 * `Open Colors Palette` - Create separate window with color samples that used in GETools.
