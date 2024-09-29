@@ -33,16 +33,14 @@
 
 # NUCLEUS PROPERTIES
 * `Time Scale` - Nucleus Time Scale.
+* `Gravity` - Nucleus gravity settings.
 
 # PARTICLE SIMULATION
 ### SETUP AND BAKE
-* `SETUP` - Create particle rig for first selected object. Use this step for setup settings. Setup runs every time for each selected object.
-* `DELETE` - Delete particle rig if exists.
-* `TRANSLATION` - Bake simulation for translation attributes.
-  * `translate with offset` - Bake simulation for translation attributes with offset.
-* `ROTATION` - Bake simulation for rotation attributes.
-* `COMBO` - Bake translation and rotation in order.
-  * `rotate + translate` - Bake rotation and translation in order.
+* `Point` - 
+* `Aim` - 
+* `Combo` - 
+* `Remove` - 
 
 ### AIM OFFSET
 * `Mirror X, Y, Z` - Mirror particle offset value to opposite.
