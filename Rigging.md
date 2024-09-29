@@ -31,3 +31,7 @@
 * `Reconstruct` - Reconstruct blendshapes on selected objects from the last selected object. The last object must have a blendshape node.
 * `Extract Shapes` - Extract blendshapes as duplicated meshes. Paint weights before extraction if needed.
 * `Zero Weights` - Zero all blendshape weights on selected objects.
+
+### CURVES
+* `From Selected Objects` - Create a curve with control point on selected objects. By default it will be linear.
+* `From Trajectory` - Create a curve based on objects trajectory in world space.
