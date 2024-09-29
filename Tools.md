@@ -1,30 +1,27 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/3)
 
 ### LOCATORS
-* SIZE
-  * `50%`, `90%`, `110%`, `200%` - Multiply scale of selected locators by selected percentage.
-  * `GET` - Get approximated size of all selected locators.
-  * `SET` - Set size to all selected locators. Right click for specific scale values.
-* SETTINGS
-  * `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated.
-  * `Sub Locator` - Create an extra locator inside the main locator for additional local control.
-  * `Locator Size` - Initial size of new created locators.
-* CREATE
-  * `Locator` - Create new locator on the world origin.
-  * `Match` - Create and match locators to selected objects.
-  * `Parent` - Create and parent constraint locators to selected objects.
-* SPACE SWITCHING
-  * `PIN` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators.
-    * `without reverse constraint` - Do not constrain original object to created locator.
-    * `Pin POS` - The same as "PIN" but only for translations.
-    * `Pin ROT` - The same as "PIN" but only for rotations.
-  * `Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators.
-    * `skip last object reverse constraint` - Ignoring last object constraining.
-    * `without reverse constraint` - Do not constrain original object to created locator.
-  * AIM
-    * `-X, +X, -Y, +Y, -Z, +Z` - Bake locators for Aim Space Switching on selected axis and add reverse constraint.
-    * `r` - Alternative mode only for Rotation.
-    * `Distance` - Locator Aim distance from original object. Need to use non-zero value.
+* `50%`, `90%`, `110%`, `200%` - Multiply scale of selected locators by selected percentage.
+* `GET` - Get approximated size of all selected locators.
+* `SET` - Set size to all selected locators. Right click for specific scale values.
+* `Hide Parent` - Deactivate visibility on parent locator. Usually better to use with "Sub Locator" checkbox activated.
+* `Sub Locator` - Create an extra locator inside the main locator for additional local control.
+* `Locator Size` - Initial size of new created locators.
+* `Locator` - Create new locator on the world origin.
+* `Match` - Create and match locators to selected objects.
+* `Parent` - Create and parent constraint locators to selected objects.
+* `Pin` - Create locators on selected objects and bake animation. After that parent constrain original objects back to locators.
+  * `without reverse constraint` - Do not constrain original object to created locator.
+  * `Pin POS` - The same as "PIN" but only for translations.
+  * `Pin ROT` - The same as "PIN" but only for rotations.
+* `Relative` - Create locators on selected objects and bake animation. The last locator becomes the parent of other locators.
+  * `skip last object reverse constraint` - Ignoring last object constraining.
+  * `without reverse constraint` - Do not constrain original object to created locator.
+* AIM SPACE SWITCHING
+  * `Offset` - offset from original object. Need to use non-zero value.
+  * `Axis` - X, Y, Z axes.
+  * `Reverse` - flip selected axis.
+  * `Create` - create aim locator. Original object will be constrained to this locator.
 
 ### BAKING
 * `1, 2, 3, 4, <, >` - Baking sample rate, keys will be baked with each N key. Default value is 1. Minimal value is 0.001.
