@@ -14,6 +14,12 @@
 ### MENU
 * `Edit`
   * `Reset Settings` - Reset all setting in Overlappy.
+* `Options`
+* `Use Hierarchy` - Bake simulation for all child hierarchy of selected objects.
+* `Bake To Override Layer` - Bake animation into override layers. If turned off animation will be baked directly to selected objects.
+* `Loop` - Use for cycles. Important to have cycle constant animation curves.
+* `Delete Setup After Bake` - Remove particle setup after baking end.
+* `Pre Loop Cycles 0, 1, 2, 3, 4` - how many loops will be simulated before current time range. Less is faster, more is longer.
 * `Select`
   * `Nucleus` - Select nucleus objects if exists.
   * `Particles` - Select particles objects if exists.
@@ -33,12 +39,6 @@
 * `Move To Safe Layer` - Move Temp layer sublayers to Safe layer.
 * `Delete Safe Layer` - Only Safe layer and child layers will be deleted.
 * `Move To Temp Layer` - Move Safe layer sublayers to Temp layer.
-
-### OPTIONS
-* `Hierarchy` - Bake simulation for all child hierarchy of selected objects.
-* `Layer` - Bake animation into override layers. If turned off animation will be baked directly to selected objects.
-* `Loop` - Use for cycles. Important to have cycle constant animation curves.
-* `Clean` - Remove particle setup after baking end.
 
 ### PARTICLE ATTRIBUTES
 * `Radius` - Particle Radius.
