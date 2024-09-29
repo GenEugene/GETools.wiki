@@ -10,6 +10,7 @@
 * `Rigging` - https://github.com/GenEugene/GETools/wiki/Rigging
 * `Overlappy` - https://github.com/GenEugene/GETools/wiki/Overlappy
 * `Center Of Mass` - https://github.com/GenEugene/GETools/wiki/Center-Of-Mass
+* `Motion Trail` -
 * `Experimental` - https://github.com/GenEugene/GETools/wiki/Experimental
 
 ***
