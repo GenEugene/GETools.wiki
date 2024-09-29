@@ -41,10 +41,14 @@
 * `Aim` - 
 * `Combo` - 
 * `Remove` - 
+* `Bake Point` - 
+* `Bake Aim` - 
+* `Bake Combo` - 
+* `Bake Current` - 
 
 ### AIM OFFSET
-* `Mirror X, Y, Z` - Mirror particle offset value to opposite.
-* `Move X, Y, Z` - Move particle from original object. Important to use offset for Rotation baking.
+* `Aim` - Aim offset settings for aim setup.
+* `Up` - Aim offset up settings for aim setup.
 
 ### DYNAMIC PROPERTIES
 * `Radius` - Particle Radius.
