@@ -24,7 +24,7 @@
   * `Create` - create aim locator. Original object will be constrained to this locator.
 
 ### BAKING
-* `1, 2, 3, 4, <, >` - Baking sample rate, keys will be baked with each N key. Default value is 1. Minimal value is 0.001.
+* `<, >, 1, 2, 3, 4` - Baking sample rate, keys will be baked with each N key. Default value is 1. Minimal value is 0.001.
 * `Bake Classic` - Regular maya bake "Edit/Keys/Bake Simulation". Use sample rate.
   * `Custom` - Alternative way to bake. The same if you just set key every frame on time range. Also works with animation layers. Doesn't support Sample Rate.
 * `Bake Classic Cut Out` - Regular maya bake "Edit/Keys/Bake Simulation". Use sample rate. Keys outside of time range or selected range will be removed.
