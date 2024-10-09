@@ -13,7 +13,9 @@
 
 # MENU
 * `Edit`
-  * `Reset Settings` - Reset all setting in Overlappy.
+  * `Reset Settings` - Reset all settings in Overlappy module.
+  * `Save Settings` - Save settings to external txt file.
+  * `Load Settings` - Load settings from external txt file.
 * `Options`
 * `Use Hierarchy` - Bake simulation for all child hierarchy of selected objects.
 * `Bake To Override Layer` - Bake animation into override layers. If turned off animation will be baked directly to selected objects.
