@@ -1,7 +1,5 @@
 ## [List of tasks](https://github.com/GenEugene/GETools/milestone/3)
 
-## [Video Overview](https://youtu.be/OEbOXapiDo8)
-
 ### LOCATORS
 * `50%`, `90%`, `110%`, `200%` - Multiply scale of selected locators by selected percentage.
 * `GET` - Get approximated size of all selected locators.
