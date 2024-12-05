@@ -27,5 +27,4 @@
 * `Highend (legacy, not updated)` - https://www.highend3d.com/maya/script/overlappy-for-maya-105076
 
 ***
-![Collage_v1 0 0](https://github.com/GenEugene/GETools/assets/31050379/fd085774-20c0-4e9f-b186-e3a6a699f404)
-
+![Collage_v1 5 1](https://github.com/user-attachments/assets/bd570551-7d91-4378-b66c-3ff64f2e5abf)
